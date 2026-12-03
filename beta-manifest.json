@@ -1,28 +1,27 @@
 {
   "schemaVersion": 1,
   "channel": "beta",
-  "version": "1.2.6",
-  "buildNumber": 8,
-  "releasedAtUtc": "2026-12-03T14:14:22.4084601Z",
+  "version": "1.2.7",
+  "buildNumber": 9,
+  "releasedAtUtc": "2026-12-03T14:21:25.9154798Z",
   "minSupportedVersion": "1.0.0",
   "changelog": [
-    "\u0418\u0441\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0430 \u043F\u0435\u0440\u0435\u0434\u0430\u0447\u0430 \u0443\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u044F \u043F\u043E\u043C\u043E\u0449\u043D\u0438\u043A\u0443 \u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u044F",
-    "\u0412\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435 \u043F\u043E\u0441\u043B\u0435 \u043F\u0440\u0435\u0440\u0432\u0430\u043D\u043D\u043E\u0433\u043E \u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u044F"
+    "\u0422\u0435\u0441\u0442"
   ],
-  "manifestSignature": "yD/\u002BpJyj1vhOoLf7ZfARL8nKyjOfacCJtZm2fGWJtFqHd\u002B97XA\u002Bt7L1\u002Buxat01TKsKvlnohSOKCtSkk79A0wAg==",
+  "manifestSignature": "BHbjp8UwAT\u002BQzh/r1Z2J7XgxTmnDbiVkFN/g7vn/SunKj8iMyLhFLTZ9REmV2eDqMypoO0qMGWIChKYSAAidBQ==",
   "windows": {
     "totalSize": 210941622,
     "fullArchive": {
-      "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/Vektor-win-x64.zip",
+      "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/Vektor-win-x64.zip",
       "size": 86005342,
-      "sha256": "fae08fd3a4505226c2ef2b1696a4b0cf3031419393453c44aee77a38d6847151",
-      "signature": "PkSxhKBeSmb4OzjmKT4h88kfYwxZ2KTgnhhRnlhStsN\u002Bz4xGqg0Rou5bDR/cd37nlLnvrha7RcXCMtgEhB8zAQ=="
+      "sha256": "88b13bfdc954bacdb91b5edb02261b61d02b41095a74a7a413cccfa554608e49",
+      "signature": "aXUhf7BwkZADoq0i/EuliHg2AW7HBjJYbwEZqoZrVw22e9HhxyEfHC/WLCmNSQvtd3yVWfNtSbJygm6MFveUAA=="
     },
     "files": [
       {
         "path": "Accessibility.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Accessibility.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__Accessibility.dll",
         "size": 21256,
         "sha256": "e8fdeeca670d064ab1f9e991be1d31b4963d9841d73481615ab2908163e25f5c",
         "signature": "0p3XxC3tukXr4G/BjW\u002BDiA3F2ukKYekCJcpJyusyFaTEwOjCr9awZ9rBnkCSjImoPmvt6qU3R1uKzy/6rLtPAg=="
@@ -30,7 +29,7 @@
       {
         "path": "Assets/app.ico",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Assets_app.ico",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__Assets_app.ico",
         "size": 14515,
         "sha256": "1d3d87ac79a401d00ba17f7d630e12214939a985e363c4ee5032508f9c3e6b47",
         "signature": "UF1L5o8D7tmHjQEc4SeVbdhXzUvLmtmEWvnfunJdxU6aM3jToXf2eooXFSNshr57KfWUPEyYLSULAEqpQ32tDg=="
@@ -38,7 +37,7 @@
       {
         "path": "D3DCompiler_47_cor3.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__D3DCompiler_47_cor3.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__D3DCompiler_47_cor3.dll",
         "size": 4916840,
         "sha256": "a05d04a270f68c8c6d6ea2d23bebf8cd1d5453b26b5442fa54965f90f1c62082",
         "signature": "ORs8dhWcMtLVLh/anKIdRDhkbqsg0dTZiSuo0BhBzC9orgLlKaSbLS8EmNsvBdPZzgn0z4JUV68tL9HSr/FMCg=="
@@ -46,7 +45,7 @@
       {
         "path": "DirectWriteForwarder.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__DirectWriteForwarder.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__DirectWriteForwarder.dll",
         "size": 502024,
         "sha256": "ba087aef5460adf1f2da4995884821cd86ea82c9e1f2a25c98eee5a9f6ee0e35",
         "signature": "izlOjHgqFIAKUfosk\u002BaeCnVgZkuXkxRzwQyo4aEEphwgPqWbjVpYDegpI508mnzR3eojxxyTWkF0IcbcUTGtAA=="
@@ -54,7 +53,7 @@
       {
         "path": "Microsoft.CSharp.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Microsoft.CSharp.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__Microsoft.CSharp.dll",
         "size": 1005840,
         "sha256": "b6ef76beda2566489b99fe4cf94c03441f909307b041b2459df149ebaf6c783d",
         "signature": "IL7fy34Bxtgk\u002BN4jWr1LbRmDeq3GMR/cY69RL2Tlu6oed/Nn320L0Ez2v0kcrdosrMyc\u002BrKGf6sEZogXoTppCw=="
@@ -62,7 +61,7 @@
       {
         "path": "Microsoft.DiaSymReader.Native.amd64.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Microsoft.DiaSymReader.Native.amd64.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__Microsoft.DiaSymReader.Native.amd64.dll",
         "size": 2195504,
         "sha256": "315a61c47c41b8d4c815f4274bb6584c1d24b4640c7eedc354ed5b03a9a1361e",
         "signature": "Hzy0yjYbmJkqMbH6Q9MKGSWdNdgODiiFNAiCJlMlAp5gG0Y5YThIX96OtRiPcbaap9L\u002B67sLu\u002BCex7FBjMNjBg=="
@@ -70,7 +69,7 @@
       {
         "path": "Microsoft.VisualBasic.Core.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Microsoft.VisualBasic.Core.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__Microsoft.VisualBasic.Core.dll",
         "size": 1247496,
         "sha256": "aee000f9fd5e32e45653fc6e7a9e8b76f62f0a7a345c729f77fba7e25dec96fe",
         "signature": "eiikW8vZkWVQ4ltVcm6GSzuBeNHIV2MSjwl0GAthOdKuYNkDIo5cqXG8Tsq9UWUe2wtGJR\u002BhafDnJA\u002BQgXeUCA=="
@@ -78,7 +77,7 @@
       {
         "path": "Microsoft.VisualBasic.Forms.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Microsoft.VisualBasic.Forms.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__Microsoft.VisualBasic.Forms.dll",
         "size": 248072,
         "sha256": "a5130e669333b3e6832e2fdf50d090038618efc000d9f4774cd6721fbd88f9fc",
         "signature": "XcWyfyiIq3oTXGGoWxglgbQmzO2NFqWl4YgbIyBL1nF9lMmDLgM6vYMmlqDQf1x6oRwtiETk/4VqwNholEaXDA=="
@@ -86,7 +85,7 @@
       {
         "path": "Microsoft.VisualBasic.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Microsoft.VisualBasic.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__Microsoft.VisualBasic.dll",
         "size": 19208,
         "sha256": "174d10faf226afe00bd5ffa0570cfe440a21af2f00496b3698d540b67448d8bd",
         "signature": "HBRDUi41gg3iZ81ehrri7MYXe6uRHt9li4T4wb6YFz2wCBJ9Zvd/PSrtS49f/kCYHaagJIV2oXwTNt3HkeVWBA=="
@@ -94,7 +93,7 @@
       {
         "path": "Microsoft.Web.WebView2.Core.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Microsoft.Web.WebView2.Core.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__Microsoft.Web.WebView2.Core.dll",
         "size": 703328,
         "sha256": "43319abb99f77a74cc7e05c987e8e3dc9029bfd95bb2bbb9eef61c4976998313",
         "signature": "jVtUGNV7wXv0POHxasNzYqFQPfha79vEd/PCBrjztASSVxeRVy/kMW64FIjqOo0xyJdOA4cZMxg7cpSe9MA\u002BBA=="
@@ -102,7 +101,7 @@
       {
         "path": "Microsoft.Web.WebView2.WinForms.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Microsoft.Web.WebView2.WinForms.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__Microsoft.Web.WebView2.WinForms.dll",
         "size": 39264,
         "sha256": "8419329e63a8f20c3ebd7acb45895779d252c06c47a325eb5d21a00c78441fb5",
         "signature": "wdL9HOEIiLHbtKp14dLmbTpdhameEVqKCMkB5tTAEE3XWtGeb/3hTDomIc6bVUSsqRg8wO0MHXR\u002BdmUMOL9xBQ=="
@@ -110,7 +109,7 @@
       {
         "path": "Microsoft.Web.WebView2.Wpf.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Microsoft.Web.WebView2.Wpf.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__Microsoft.Web.WebView2.Wpf.dll",
         "size": 87392,
         "sha256": "cdff3f5ff6c317224274786423f3c7aabace34397ce391232fc630df941d75c2",
         "signature": "7Q66EQRS\u002Bxb9qnuPkOzF174UohCcWx87TRYnT1hsDj7RjZ\u002BaoDWoYS8s14M/AiuYPLpTVkFeitOA4oyOwXA5DQ=="
@@ -118,7 +117,7 @@
       {
         "path": "Microsoft.Win32.Primitives.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Microsoft.Win32.Primitives.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__Microsoft.Win32.Primitives.dll",
         "size": 15632,
         "sha256": "d2ece2888e84009fa0d802b471a8a79a922cb76069a6dc083251aa258a9c3ce9",
         "signature": "A01ja0GY\u002B6RVI4chsJjvM4Zsscz3Sn1aZQo8Onr4pfe/WF0Glr0R1Ir/sDThiJHP3jscZhhSxuP2bNwTGcx0AQ=="
@@ -126,7 +125,7 @@
       {
         "path": "Microsoft.Win32.Registry.AccessControl.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Microsoft.Win32.Registry.AccessControl.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__Microsoft.Win32.Registry.AccessControl.dll",
         "size": 35080,
         "sha256": "714962ef9014c424b570327fcea82bbefbe86c17e7fd132767f5ecda04ac3f6d",
         "signature": "6/GamBYojLT\u002Bn7TIYESUTeovZ8kCgSHJ851zPju3RFeAyiILyTM5uS3AbzQUGSjGxytMqlsVHRlalZk77chpAg=="
@@ -134,7 +133,7 @@
       {
         "path": "Microsoft.Win32.Registry.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Microsoft.Win32.Registry.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__Microsoft.Win32.Registry.dll",
         "size": 121096,
         "sha256": "906b6d70e1630e7eb1d565f35eab0a72a3851a5f8a4710fd8c4d5b24e788e361",
         "signature": "r6Z/yxRPNYKQ8TWqoIEKXAcUTUwthdgSJF6W4hRir56MsK98voGr5KWsdrJ1D4Q5gfPOsNa0nTpMF9X6G51lDw=="
@@ -142,7 +141,7 @@
       {
         "path": "Microsoft.Win32.SystemEvents.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Microsoft.Win32.SystemEvents.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__Microsoft.Win32.SystemEvents.dll",
         "size": 96520,
         "sha256": "5eb7e4da504fa801e834b1745b6e239765a919c93d5e6539d300e326c0096147",
         "signature": "h3Ri1N0t18c\u002BTyHmaQcVasJRyHKhKJSbihSAFZoxP1249TGR6Glt3/ZqYhl/69VrLQ8cdqhFfr33XJ0SWcaeCQ=="
@@ -150,7 +149,7 @@
       {
         "path": "PenImc_cor3.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__PenImc_cor3.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__PenImc_cor3.dll",
         "size": 157960,
         "sha256": "14d3314952cbdaca7180e31070b86ee8bdb0c5858898f3c873b21a419c255c08",
         "signature": "q1iLgJ9CoBC7vWM1p1y3aovgAxxYirO6ExY4QywOF4HF62PRqclJyJ6hpPySHVmhAfMonfqOznr6is5peOWYBg=="
@@ -158,7 +157,7 @@
       {
         "path": "PresentationCore.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__PresentationCore.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__PresentationCore.dll",
         "size": 8542480,
         "sha256": "eae7bf6e97013c623cc4b562e4a686bf39200ada32257ee8936f52a70523a9b9",
         "signature": "fg0/CrV7thqL3OEcWgQXBEZmIh\u002BiJnyoRErf3QMV5WxKVpFCtHv7OCjb8usOq94DT1vL/jGYemc8qD/OxJd/Dw=="
@@ -166,7 +165,7 @@
       {
         "path": "PresentationFramework-SystemCore.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__PresentationFramework-SystemCore.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__PresentationFramework-SystemCore.dll",
         "size": 39224,
         "sha256": "7af541d057b09d8fc87e3f2de6cf0d72fbde60ad944bcfeb47655f209ef96494",
         "signature": "L2YBliR5uaKw5NxRvyig0nwvUhtiCQHII8sQtO1Ee0WHLgZl6MtAulikKEzkEqNhpe1niNF31ZWVnTcitqtRCg=="
@@ -174,7 +173,7 @@
       {
         "path": "PresentationFramework-SystemData.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__PresentationFramework-SystemData.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__PresentationFramework-SystemData.dll",
         "size": 35128,
         "sha256": "f021150548b728675307756e5dedf8c1eb8836468c61f3118a0c26e393495623",
         "signature": "nQFDs832Ph21fX/2Jz\u002B6aEOAE0j279YAw4RHvaCZ\u002Bn8HZdmf7t9KgmkqvS46RFIK1QPjk2kO3OZDZj\u002Bh9lz0CA=="
@@ -182,7 +181,7 @@
       {
         "path": "PresentationFramework-SystemDrawing.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__PresentationFramework-SystemDrawing.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__PresentationFramework-SystemDrawing.dll",
         "size": 35080,
         "sha256": "37c40fc718dc5ad2626d67f431523737b21c6777d76fe95515a65ff475f64219",
         "signature": "u7tjhWdJkLqHrK/pnQrX6Ptt3ant0HgXVKs5GKvrH6pwHbSKc\u002BZCY\u002BHQCgeIptTCnJ9Iuhus9QZ7QQEvZF\u002BLDQ=="
@@ -190,7 +189,7 @@
       {
         "path": "PresentationFramework-SystemXml.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__PresentationFramework-SystemXml.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__PresentationFramework-SystemXml.dll",
         "size": 35120,
         "sha256": "5bbb0c0b14e0c4af099e7fe898d96299b5cf04d596bbb0f8689a86a2890a727e",
         "signature": "U8O2\u002BK0STlrT7cnAq15nR7nINwc49GFBGusYq0OLsjvrtpe23hDDVVO1bjhOYB4KDoM5HUzdzzkmF/B10uR\u002BDA=="
@@ -198,7 +197,7 @@
       {
         "path": "PresentationFramework-SystemXmlLinq.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__PresentationFramework-SystemXmlLinq.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__PresentationFramework-SystemXmlLinq.dll",
         "size": 31032,
         "sha256": "7d05cdac6eb816046dfd4bf52e21066a7a96488dcb1955e7a61a7364657baf70",
         "signature": "Zwd1MZvXkugSlVfez5Ansn/x8UCdYxLFj4wSdQrQClZdN4/aKOBP7Ii4/8jQLD2ESdErq7Y79rGuvXKnm2L8DA=="
@@ -206,7 +205,7 @@
       {
         "path": "PresentationFramework.Aero.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__PresentationFramework.Aero.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__PresentationFramework.Aero.dll",
         "size": 444728,
         "sha256": "6710a3978d9d520e8781b8e2782521cad340bd78afd412167b3f6319bc8b67d3",
         "signature": "xcpjkfTNoe0xh9nGEtbLgmZSb1kAhYHtwjRjH7L9mugNWFnHxqhwl\u002B2RzMdWYkiPYO/Gqyy0rlTBtp1fEW\u002BIDg=="
@@ -214,7 +213,7 @@
       {
         "path": "PresentationFramework.Aero2.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__PresentationFramework.Aero2.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__PresentationFramework.Aero2.dll",
         "size": 448816,
         "sha256": "b0e80e9d29a13d490165153a7f3026d6c45a7863f3abe03f459354693d4268ae",
         "signature": "aee3g7itFL2ogD09tzZdr\u002BZa8AsfwDCFMqyrVlPl\u002Bq/d7RgJJ480JYg/C4BsUnXb/IungOPJhV2Re6/uk6juCg=="
@@ -222,7 +221,7 @@
       {
         "path": "PresentationFramework.AeroLite.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__PresentationFramework.AeroLite.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__PresentationFramework.AeroLite.dll",
         "size": 239880,
         "sha256": "7304f68fa6b6ced5ea8e71a45c3dc945230aa552dd38ee9a2a76ba05fc8362f3",
         "signature": "qIO0J30sA6qPQbQee2g22TLBhnI5OsuvydzqZxo/5j0JkRgT7x235cZQqEmB1iMGK/oCUL9qHnmCxJqM9sIjCg=="
@@ -230,7 +229,7 @@
       {
         "path": "PresentationFramework.Classic.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__PresentationFramework.Classic.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__PresentationFramework.Classic.dll",
         "size": 272648,
         "sha256": "326dea692e14e8bebe3a6cd90e0a21eccab7fd9dfe3a0fd1fbab049f0c5b3638",
         "signature": "VlqNnO0Q75GfaImBYU\u002BlxNMRDvc2fx7wfbQHi1lR4Qs2hBTu0AUwpqSBDBJtEOU2PS1nvWi92DW1rIuJPS7BAA=="
@@ -238,7 +237,7 @@
       {
         "path": "PresentationFramework.Luna.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__PresentationFramework.Luna.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__PresentationFramework.Luna.dll",
         "size": 670008,
         "sha256": "214dcdceb6cd2d894ef059ee5eda50d66e31407c5bf52dd2b7b1006859f33302",
         "signature": "kZ\u002BKQwglfxj\u002BAzFgnBOCodOdm0krMC\u002ByEQ3GSkuTIZvE13yn9wxYdERbjiyWMeRM3PZ4oZotRac3gX/6F\u002BrWAw=="
@@ -246,7 +245,7 @@
       {
         "path": "PresentationFramework.Royale.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__PresentationFramework.Royale.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__PresentationFramework.Royale.dll",
         "size": 334088,
         "sha256": "7a4b27383ec366196813e210bab9fa862a181e3283c00431effc86d31329a1ee",
         "signature": "dliOTcEnM0rIMEFZFqO3pOSiYJbrwdyrRKe2bSdO\u002Be\u002BXr6jQHvgRzT69fyjJiEPzzB6GbnhIBZJghenX\u002BlZiCQ=="
@@ -254,7 +253,7 @@
       {
         "path": "PresentationFramework.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__PresentationFramework.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__PresentationFramework.dll",
         "size": 16128264,
         "sha256": "602e73aeab3131a14f6916b8307e057929a4b61326492e2bdb850587061f1a1e",
         "signature": "xV/YsquzNW1SOEp/NnmtHnEe\u002Bf3pys3odjhJDJcD22xXyKxzOyOcA\u002BaSOC9Hfiy1hMfXSyL1WS7Trcrme8b8BA=="
@@ -262,7 +261,7 @@
       {
         "path": "PresentationNative_cor3.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__PresentationNative_cor3.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__PresentationNative_cor3.dll",
         "size": 1235752,
         "sha256": "75fc0d383ea009ea9453a4589fa8d88d149abcac371bb5eb983d6ece8f1243eb",
         "signature": "VkcPjXevjwsW8UkHcGXKyueiiw0KtyGZJGTruWXjMga/hoeOcHZusEgaxXF49aYaXh5YXj7PHyljKYZAyfl3DA=="
@@ -270,7 +269,7 @@
       {
         "path": "PresentationUI.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__PresentationUI.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__PresentationUI.dll",
         "size": 1288456,
         "sha256": "25caacb1624e14c582cd88200ad43870928730f3c56b9ddf9dbc6712d37f29d7",
         "signature": "XU1g42M2nqiGPDH2yW8Cuc\u002B1cEhg0Si77VMHBYJPqvnyU1EYckEp4Xhj3jJ0pSa0cnucFnafrdDHMsiwJPnICQ=="
@@ -278,7 +277,7 @@
       {
         "path": "ReachFramework.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__ReachFramework.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__ReachFramework.dll",
         "size": 1603896,
         "sha256": "2910f83fd4277f146007bdbe7de15e4f94b769b8fa11363cdc3b2319ce7e716e",
         "signature": "V8G5BWo8qHvW8Az0\u002Br\u002BCjKfV7K1CGAnwoxbvdi6lPRZ0sFzEnGftg0oT6KmZRxZNsgKm3/y0w3o\u002BY1n5aSK0DA=="
@@ -286,7 +285,7 @@
       {
         "path": "System.AppContext.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.AppContext.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.AppContext.dll",
         "size": 15632,
         "sha256": "3c57a7696eb1d3c0ef92c788db9d319045997f3d4e4acd4bf19af6c01493f3c5",
         "signature": "Tc28NdwYlULZ2gIxjvZWLOULxxI9aHNKRQkT0NkmNDgQK72PEBzFw4Ug8u\u002BYL6UTHZFewWZfCthOWDH9\u002BAbqDA=="
@@ -294,7 +293,7 @@
       {
         "path": "System.Buffers.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Buffers.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Buffers.dll",
         "size": 15664,
         "sha256": "be0676a25a7d06671f9e875bb95fadfdc757bf1ef1371a804d869744f74ee2fa",
         "signature": "XJOslBFT/RyELko0lL\u002BaAJyyTB8wJuWG5TJg6sJByubJAZ0NoooeFMo5vayVnrkOGiUpRp6Mmw/ysb8XXBfTCw=="
@@ -302,7 +301,7 @@
       {
         "path": "System.CodeDom.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.CodeDom.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.CodeDom.dll",
         "size": 489784,
         "sha256": "e2a77e937a6f060917bf4a44415831bd044fcabac2f01b5ffc7d7d77054408de",
         "signature": "GZ4LiwQBHEKOdAZ4ojfNHtjcO7yaV5h810D9SXovAjeNQy\u002BSMSEvvMulkhBUMBtPaXNxd6XEReQzxCiPQJovAQ=="
@@ -310,7 +309,7 @@
       {
         "path": "System.Collections.Concurrent.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Collections.Concurrent.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Collections.Concurrent.dll",
         "size": 276744,
         "sha256": "4e00a1b4696fefc0384d1060b4330ee1321f221b9fa76d84958f954da677d873",
         "signature": "N7vCASXn4K0PVWbUVqcozg4rGm8oNivxmudryPc\u002BlhD0whhAPV2hcsAuVrV\u002B3kS7eqPS4aBq2IrFxZmZ7erVAg=="
@@ -318,7 +317,7 @@
       {
         "path": "System.Collections.Immutable.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Collections.Immutable.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Collections.Immutable.dll",
         "size": 837944,
         "sha256": "61030351d8bc49e2345597f4a115a8b783b3fa7f3cf5949b16ac1708debf04c3",
         "signature": "QM3Yh/4kgNfFj3qn/iu4j/Nt1x6m9FUqpdBvVEfTIaT2fuHQ1volWCk5ETgyOQP5YZovF7EsSTsEDVHx0E\u002BWCA=="
@@ -326,7 +325,7 @@
       {
         "path": "System.Collections.NonGeneric.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Collections.NonGeneric.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Collections.NonGeneric.dll",
         "size": 104712,
         "sha256": "37045a5334be120d61488fcd1d44e6751598e036c0cf6f5e4a5f62521d53aa22",
         "signature": "clQfq\u002BwYD3kpiHjRj4G\u002BOAeMi8sVfvIHjM/\u002B6tL53lEH8\u002BaNPsB03jfOfjY/tT/iV5AtAhyCMzkgg8ZrxpMrCQ=="
@@ -334,7 +333,7 @@
       {
         "path": "System.Collections.Specialized.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Collections.Specialized.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Collections.Specialized.dll",
         "size": 104712,
         "sha256": "1fddf55a3f33a29c7ab165f961403669990043897d9f7933228f70b313500d1f",
         "signature": "yxk\u002B7iXzRx/dE\u002BMu88rMHITkaovIKWodc/S\u002B1RDVGG/J9jxHoT7eOpG5O8sQzY/AMgaMFGBfE7XowfTyKYOtCA=="
@@ -342,7 +341,7 @@
       {
         "path": "System.Collections.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Collections.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Collections.dll",
         "size": 260408,
         "sha256": "574b3a1e5a3e33f0e03ba345f314b356bcb17b2e89563adbbf7551fd6dbd30c7",
         "signature": "GS2481lA8sJlFS3ePpcGxKi1xLZuwsprN5hRGa8lY5FqMFM/UHXpiAo7fH0sC/I2PziFLFDa7r0FADlLW\u002BfyBQ=="
@@ -350,7 +349,7 @@
       {
         "path": "System.ComponentModel.Annotations.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.ComponentModel.Annotations.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.ComponentModel.Annotations.dll",
         "size": 203016,
         "sha256": "956eced688de9d333cf8a32f73f98e406a99ddbaa964022e09014e53fa3e1866",
         "signature": "Lq0wagNJEk\u002BsI8CO6q2jMcYDuEV4QKG4IKqXFPnEJE4pVWgVQI6Lif4iAoEAVdaOeEnq7SUHKzNKlRFNA1bzDA=="
@@ -358,7 +357,7 @@
       {
         "path": "System.ComponentModel.DataAnnotations.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.ComponentModel.DataAnnotations.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.ComponentModel.DataAnnotations.dll",
         "size": 17160,
         "sha256": "26bd876a8e051c0c7bb0c51f98dc74411bb47e335b0d4073c5ca77d81adde626",
         "signature": "MxdmO4LvsHTWPYOwGiUEId24r5B\u002BVgGDB5meFkYu906YBKUJGDrgGjCus\u002B01cJIXfqd\u002BKzg5D7jCByGXlZpaBA=="
@@ -366,7 +365,7 @@
       {
         "path": "System.ComponentModel.EventBasedAsync.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.ComponentModel.EventBasedAsync.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.ComponentModel.EventBasedAsync.dll",
         "size": 47368,
         "sha256": "c98aa4d48a42f506cf4ae9262a423ca9d435896f3b1a08076de0f9f2cf0d2768",
         "signature": "nW8cje9kW/\u002BFKLE4BaLRq623/WZm/F7xAzmzNCd1uEXD6OLpZe1/nkopluj40cM2BjWllV3pzlqU3itm2wrrCQ=="
@@ -374,7 +373,7 @@
       {
         "path": "System.ComponentModel.Primitives.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.ComponentModel.Primitives.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.ComponentModel.Primitives.dll",
         "size": 80136,
         "sha256": "524178733a71605b671b566e2c5512191c2f84231972c7a9323cdb334a404201",
         "signature": "icGlvKaGwbw9\u002B4yE4vbaThkz4VVTVvdyf3bjUUn7AzYcEA8G6UCumyUXEgx\u002BIkoi6LoysQXaIFHUpE9uNlzwAw=="
@@ -382,7 +381,7 @@
       {
         "path": "System.ComponentModel.TypeConverter.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.ComponentModel.TypeConverter.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.ComponentModel.TypeConverter.dll",
         "size": 747832,
         "sha256": "6306e085f156079d15a690d32fdd7f4461331e7e16ec077bdaf2b026a7172031",
         "signature": "zVPLap7/twSYexZd4lFdyS/VshYjXnN9YxdZT1G7mzwmoAXIeTSIT23SEYHRbV91HVKi87p/HPq6ZtBGreOBDA=="
@@ -390,7 +389,7 @@
       {
         "path": "System.ComponentModel.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.ComponentModel.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.ComponentModel.dll",
         "size": 30992,
         "sha256": "6a6dfdb5bae340bd3fffbd00829e09b32ae2434e8fd175ef6b8365ae0e271afe",
         "signature": "8v\u002Bs6MOe/vBKDsohLVlGH0NPHRcPY/Frrn4AgxJnER00J6flv4H8KgfOuSJ\u002BOTP/76BQr4ZzWaioAGDOeEWPAQ=="
@@ -398,7 +397,7 @@
       {
         "path": "System.Configuration.ConfigurationManager.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Configuration.ConfigurationManager.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Configuration.ConfigurationManager.dll",
         "size": 1075512,
         "sha256": "64b3a79a3fefe7608305244e8729145d8e74c9b62998fe824937fafc841127b7",
         "signature": "J7nXLEWBElQBgSpQt6/LsPLsCec/b8W44zZDLWuu/vPTPUmAvNFCSseuaDXDx02egklN13a2VGNA7yma4dHQAA=="
@@ -406,7 +405,7 @@
       {
         "path": "System.Configuration.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Configuration.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Configuration.dll",
         "size": 19728,
         "sha256": "3656a85293e0c5c5e4d3b04d4676d593753659d6195df0ec050f1f30e1d20170",
         "signature": "qMbqx5oAF5WXZe8o/cvnWWFdm64ShW6U5VSruRpybkNOcfdul9Z3n9kLEO08qjWCHvFHHsljhZOF9q95\u002Bv8dDg=="
@@ -414,7 +413,7 @@
       {
         "path": "System.Console.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Console.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Console.dll",
         "size": 174344,
         "sha256": "d83ad195add85a6c963c54b8f79afdaa30e08cf20649bc283d9500efb0268bfd",
         "signature": "vUNaXcukiz0TJlPQAWtR3scldrK2UrjgCwbx\u002BaIjppIrkUPSCQ2d/BGduj\u002BhFlUkUkuDam0xeEuUelC/8Q4oDg=="
@@ -422,7 +421,7 @@
       {
         "path": "System.Core.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Core.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Core.dll",
         "size": 23856,
         "sha256": "a880cf276206421166fa0d9bcd3691a76393f8d94b41a6d691d838e198633399",
         "signature": "Wf3Dp1jzDQT9CPA5mcOQZRj7ZR0iBoB8vFRaexUHc4XeonS4GL3aLFgFygKfhzOH0McqyIz5P7BeomzB5SZnDA=="
@@ -430,7 +429,7 @@
       {
         "path": "System.Data.Common.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Data.Common.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Data.Common.dll",
         "size": 2861360,
         "sha256": "7e11d026844835103caa6fa6989c385e194d51b7b5095560da289837d7730998",
         "signature": "IpyKn2kFyuQFfduLlDYJxMiiMeGvk\u002B05LLySADd\u002Bgb3dyMFdpImFvzUf/QqxIKlqydD2TWAH6ejoVEgtQHUPAQ=="
@@ -438,7 +437,7 @@
       {
         "path": "System.Data.DataSetExtensions.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Data.DataSetExtensions.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Data.DataSetExtensions.dll",
         "size": 16184,
         "sha256": "4d7a0bfc59ae0cf7e36f46ade0a2d84c5ef98fad7d7139df9cde415f512ba9e0",
         "signature": "rxhlKXZmYvU4sMdOAWTw1YjZOc2So4PtVJATDk0AVk5v1UvCtiKJ5agABnG//pmyCpDrVwP2bNcROIv23nieDA=="
@@ -446,7 +445,7 @@
       {
         "path": "System.Data.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Data.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Data.dll",
         "size": 25360,
         "sha256": "0c96f38c58474722e22c64c39cbaebfb42a828e60d3090f50fd33011dd834154",
         "signature": "ianzK5jYd1KxHb5tO5kQoWRjKzmkCiSmXTdFkktacwUawbwIJS/Lo275LqOUlg3D/yAqbbRXsLHegUwX8knjAg=="
@@ -454,7 +453,7 @@
       {
         "path": "System.Design.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Design.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Design.dll",
         "size": 22320,
         "sha256": "db20c828e1a899ce95625deb69c0155b1c7f80c6334f20d11eb2fb646c9d5234",
         "signature": "Yud3b1/Xc/PhfxQIHNICid/a0t2vz7lvBqRKMEC\u002BHQrf6PlNfEYs3IyPgG0zpqt91X6MH8bnbnzGIcOGdnF/CQ=="
@@ -462,7 +461,7 @@
       {
         "path": "System.Diagnostics.Contracts.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Diagnostics.Contracts.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Diagnostics.Contracts.dll",
         "size": 16648,
         "sha256": "234f1c40b7e000e756ab0d08649cf1dc6c1e36687ebd662563f9dff54996f442",
         "signature": "yIh\u002B7S1O0ef0dfOL0PQ6mVCh2Lt40JEqQZfJCGraQxxeO\u002B56vnqnfO5ofvBCqkuqn7TN8yqUUj8cW2SjA6S8Aw=="
@@ -470,7 +469,7 @@
       {
         "path": "System.Diagnostics.Debug.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Diagnostics.Debug.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Diagnostics.Debug.dll",
         "size": 16184,
         "sha256": "39b3c6d614edfa9e46b94863bb8f41aa70fef8d9dd1615c53672b3385d26e3b2",
         "signature": "CFcZbL66WtKiVq3HNx7t8\u002BSnsrqEVmUy3Qd0JbYJQv82OFLCvsHMTi1F6V3OjIG7CSZSNs5XY/M/3zliWOmZDg=="
@@ -478,7 +477,7 @@
       {
         "path": "System.Diagnostics.DiagnosticSource.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Diagnostics.DiagnosticSource.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Diagnostics.DiagnosticSource.dll",
         "size": 416056,
         "sha256": "4f732569917deab7d0a0c3004c9d366a1a877f0d16021b84a449db828d3b8d02",
         "signature": "lZE/y5KNHZzGu9io2w6tCJonCY67b//cbG45GoyHrlhhYGX1tu4w\u002BQUOiaLEXmca0TnDEUxjbbOhEWy9r0BbDQ=="
@@ -486,7 +485,7 @@
       {
         "path": "System.Diagnostics.EventLog.Messages.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Diagnostics.EventLog.Messages.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Diagnostics.EventLog.Messages.dll",
         "size": 801032,
         "sha256": "299c2b496828bdfeaa1cfc81b490819e80dbf5fb58b40cdb192ca94bed887902",
         "signature": "di\u002BXqtVr3MJv2NgRaYlqIDZYdZCFyW2QNORtttn3zZFc5ocIizL9aApcW5GyCassiDFvCT9GFolKLZm0JEU\u002BDw=="
@@ -494,7 +493,7 @@
       {
         "path": "System.Diagnostics.EventLog.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Diagnostics.EventLog.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Diagnostics.EventLog.dll",
         "size": 387336,
         "sha256": "c9cdc374959eb665b41cc0b4e743541efbf28858b30990052d4554a697ec089a",
         "signature": "4sRzLTZCROzNr4lb3Bj\u002BUYZcOktZBKtrVzVU1iJ8pUBOT4RIP9bqYR09ImKIQGfV8eHNLLa2UTSSTCw2cxPTBg=="
@@ -502,7 +501,7 @@
       {
         "path": "System.Diagnostics.FileVersionInfo.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Diagnostics.FileVersionInfo.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Diagnostics.FileVersionInfo.dll",
         "size": 47368,
         "sha256": "3e40792bf8d8188b6f067313c56c2e841cf229e38ef25a63e73cb472b2752888",
         "signature": "L3p/4uSqQL7QVLVtkpZ5/4ylXWdQR0cbJgOA5hShJ2veXfXgq9B294HJeEbRX3zc/S81ZyJ9ZTceFDjqCwmTCw=="
@@ -510,7 +509,7 @@
       {
         "path": "System.Diagnostics.PerformanceCounter.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Diagnostics.PerformanceCounter.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Diagnostics.PerformanceCounter.dll",
         "size": 289032,
         "sha256": "246182fffb36cbc853226e97367d99a803d3f3e66a5c1824d31b6d73561b08f8",
         "signature": "9w3Bcpv3M246RjrAiF9MMb/J2U7Tlmieu8zjOOMBSZ6f4n5rD66N55QaOBU70PdNaic8y1shQfIRyeZOAaunCw=="
@@ -518,7 +517,7 @@
       {
         "path": "System.Diagnostics.Process.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Diagnostics.Process.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Diagnostics.Process.dll",
         "size": 338232,
         "sha256": "05d7f7bb7b30da3dccc19e95b395ddfbd662396e3390ab6aa6a0a387d228d7a7",
         "signature": "/qxEyLRorYFDaH4klUJRUjGeci/QZArZu8CZ3ITwsIlwcfajJ7TSRu/jcGXiC2oeBt9sGtho9LQUeluiDl0RAA=="
@@ -526,7 +525,7 @@
       {
         "path": "System.Diagnostics.StackTrace.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Diagnostics.StackTrace.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Diagnostics.StackTrace.dll",
         "size": 47408,
         "sha256": "58825391a0436a730f0af7c187cd373226f067ac0f33d687f7c3ff1055a7c126",
         "signature": "GUhWvZ76KATxbl6MfsJfJPdBq5h/NQKpOyOkBa9WJtLOPMYfHCLcgadP\u002BEJvpsgMThoWxsWxBzygyxmj2vddDg=="
@@ -534,7 +533,7 @@
       {
         "path": "System.Diagnostics.TextWriterTraceListener.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Diagnostics.TextWriterTraceListener.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Diagnostics.TextWriterTraceListener.dll",
         "size": 67848,
         "sha256": "4dea35514e4bd5dffa07595973e5fb7679e8d5102f248e64cd75328404f6491d",
         "signature": "svzccjcvRNBnhzAbge6tRNRdef5uGQ/lIOWkj3BIk6fkyfcp1I0cTQ3c4f/Qk64aVt0XhxLCNdE\u002Bc\u002B8gqUmRAQ=="
@@ -542,7 +541,7 @@
       {
         "path": "System.Diagnostics.Tools.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Diagnostics.Tools.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Diagnostics.Tools.dll",
         "size": 15672,
         "sha256": "eff8e57315881816cdae2f1a224a9bcb130cd4d46a8a87e38a87bddb59cb2c6e",
         "signature": "H2bZ2ZwO7Baf8sk9HpjkXMlb9dj7Ys2yrfMPAqY2Q9O9UQQrZHVY0nWkpvJ\u002BN53U6Fdz/X7GvxYO0Hm\u002BkNa6DA=="
@@ -550,7 +549,7 @@
       {
         "path": "System.Diagnostics.TraceSource.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Diagnostics.TraceSource.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Diagnostics.TraceSource.dll",
         "size": 145672,
         "sha256": "5c80463b6ce0c340751454fccfb93bf4eb124a8259dcacae3724e17062096597",
         "signature": "X1XpBMrjhnQMNfwyEWs\u002BBaNMAfel6S4/gvjSxCd9RRSN8z9ymUuS3Q3jIGBo8dz4fvw2Qu1oQ2QwCY0Bt0JQAQ=="
@@ -558,7 +557,7 @@
       {
         "path": "System.Diagnostics.Tracing.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Diagnostics.Tracing.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Diagnostics.Tracing.dll",
         "size": 16696,
         "sha256": "cc825b68714341c3ddaf15a7f79826dfd03e47ef51db2060792bdb47c92cd87d",
         "signature": "muOZTfrbWsSQUE80LTaNX\u002BDu9I9L/4i67G9fBFc0UbYNpA\u002BNIZLmwgGCVOi\u002BEQ1DP6sPKhxB461fWJ47aK7ZBA=="
@@ -566,7 +565,7 @@
       {
         "path": "System.DirectoryServices.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.DirectoryServices.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.DirectoryServices.dll",
         "size": 1046792,
         "sha256": "28df1841a3fbb9ffd524600d160297549f40505063761867b92b7ac33e65eb55",
         "signature": "kvgWjEqZdduVOQm\u002B6akrv7SXCI9z\u002BTbH60Tu7ITYy67EGW7r7s9yAPhTrzRf0NnJ8sOoewdwM8DJAolbjNRbAQ=="
@@ -574,7 +573,7 @@
       {
         "path": "System.Drawing.Common.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Drawing.Common.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Drawing.Common.dll",
         "size": 1530120,
         "sha256": "1e6a8017031aa11ee533b72428274c6b9ff7b2e40a3f4a8d041d773dae937a3b",
         "signature": "3JY13XrUHzdeadO5/\u002BmIwxlQmycnjSaRqTnOmKI2Prw9oynz6uN02Yz8UIRcnqPt9RgCoz0HNPQJQpp5rhoUCQ=="
@@ -582,7 +581,7 @@
       {
         "path": "System.Drawing.Design.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Drawing.Design.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Drawing.Design.dll",
         "size": 15624,
         "sha256": "cdd44e7eb17890c7aa31027e915d55fea0b150b116f00b74d3b8c48b45e21173",
         "signature": "yGphTwNfOnK2G6BNn7/8f0hujO2CVEV8KJ3gzcy\u002BpfkPxav2WKftOY6aAEznkz5vppQJBUpR9icjBOLe5RScBg=="
@@ -590,7 +589,7 @@
       {
         "path": "System.Drawing.Primitives.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Drawing.Primitives.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Drawing.Primitives.dll",
         "size": 133384,
         "sha256": "cb17247e574e8edf883565402118cb167752b927986eb5825c37408a619b3d28",
         "signature": "jJIbghlKxV6wXJDlpmO1/xQt8xvgITsHQYZ3HCrWMoUu1VOTA0r\u002BEiZSCQOSZ38MKa9oBx7VIX7oDDeSYrO5DA=="
@@ -598,7 +597,7 @@
       {
         "path": "System.Drawing.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Drawing.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Drawing.dll",
         "size": 21768,
         "sha256": "6b512e77a156b8b9fea4d5632091a90ad018eb63ea29a9b52f4cf29cb8d567b5",
         "signature": "AG1tp7BRBOJ9\u002BuwxtGNYW1xINOvyfc80Ou8suckfmhX3053k//LVTI2FMnwfTUVAzKqsDfV3UhBu0bIaaFEmAw=="
@@ -606,7 +605,7 @@
       {
         "path": "System.Dynamic.Runtime.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Dynamic.Runtime.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Dynamic.Runtime.dll",
         "size": 16656,
         "sha256": "567ecfd6e5e43e9eb44f35f2808eb0f13ec0a9bc4fccb0a4237b8ebaba8de5e8",
         "signature": "eIbOXE7XqKiA9/cNcXJE1aDyvQ/fRQzR0IYW/HwDisL\u002BhGar/3zsjNy0ETba0Ujwrnu5RI/ZX7StTxOdlJU2CA=="
@@ -614,7 +613,7 @@
       {
         "path": "System.Formats.Asn1.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Formats.Asn1.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Formats.Asn1.dll",
         "size": 244016,
         "sha256": "b42aa6a93d16b0d91d1ba88f6de358f36c0a1814f05191e701366958d5ca327a",
         "signature": "fMziZ6yaajmD5Jz0pZItTTygfDsTfOBIPSEUBBPd6kegywrEzriLkmC6hI8GOKML60iM0Xa6cMWd6d5dRdLWCA=="
@@ -622,7 +621,7 @@
       {
         "path": "System.Formats.Tar.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Formats.Tar.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Formats.Tar.dll",
         "size": 272656,
         "sha256": "2a31ce39e5b73e78603ac18266e16fc0f4860452ca62764c8c235467e3aa20f9",
         "signature": "z/J6YqtIy1AWKKGjiewn2Z88690FdiTfLoqtbJTi0W8CemapRbUSf\u002B0r0taRZGYoiWRlXVz0wSZp8jdwlL1yDQ=="
@@ -630,7 +629,7 @@
       {
         "path": "System.Globalization.Calendars.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Globalization.Calendars.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Globalization.Calendars.dll",
         "size": 16184,
         "sha256": "9ce5c35858662f5fbc3a3d2e376e9cea5f98509912d6cfbc19c41bdb96bddc45",
         "signature": "q8tW6hRWNuD9ad0ssQ\u002BU0A/X0dh/Pp1vwDq7VIGNgk7CewnqEcO36rsSL3bJFd8b2u7wJP3cJV/0/kQ1NqLgCA=="
@@ -638,7 +637,7 @@
       {
         "path": "System.Globalization.Extensions.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Globalization.Extensions.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Globalization.Extensions.dll",
         "size": 15624,
         "sha256": "d2d62ddf0fff53bfc2b0b5c72492771b09cf6e8d58654c860ae879323014cf3a",
         "signature": "I2GuKc1xthXtLa45yq2nU5QGWvQ/HvrIj24OMfgXvGVMAs3Ca2X2veehJeor1nLkTYJWd8B0GuXaPT3Eq5UwCA=="
@@ -646,7 +645,7 @@
       {
         "path": "System.Globalization.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Globalization.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Globalization.dll",
         "size": 16184,
         "sha256": "086a52a8730a4bf14005333e87807158cf85bd1ad225b6381b776f1637aa39bb",
         "signature": "c8rL7nxCH9SGh6DMn3CvFaJa9F/ZePLiwd5gVTHX9vTSn1UEaZoxFxgW7dpmPgOtfczvp5TWzmB7/FrU6YG3AQ=="
@@ -654,7 +653,7 @@
       {
         "path": "System.IO.Compression.Brotli.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.IO.Compression.Brotli.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.IO.Compression.Brotli.dll",
         "size": 84272,
         "sha256": "e6a226695d956cfdb77bab3787a2505432a3843ac52838778fccb210cc349dc4",
         "signature": "G0hSXoE\u002BsO2anHHdDlg7Uqrm3bcHiHW9\u002B5sljLs7v3oVw3ipSZXp5A1wcfWXcp8vQrO3pLy4lOQJOYBM4qkQBQ=="
@@ -662,7 +661,7 @@
       {
         "path": "System.IO.Compression.FileSystem.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.IO.Compression.FileSystem.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.IO.Compression.FileSystem.dll",
         "size": 15672,
         "sha256": "8384e01608447be802d24df8f8e21bbff0f6e44e841e5fdc517a90461e36e1b4",
         "signature": "OhiKKqjayo1j1aQ\u002BXoyM1dvQfGy59hNqZIArtRYDFwZgy4UAcQJ586G/f55bESDqYtw04AzL81OZdOHFad8GAw=="
@@ -670,7 +669,7 @@
       {
         "path": "System.IO.Compression.Native.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.IO.Compression.Native.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.IO.Compression.Native.dll",
         "size": 829192,
         "sha256": "028e90473e8606832eed202bfbe69b9d500d4730c31e2ba19abbda119d4cf6a3",
         "signature": "M7EonD0sCVozSLIIGcuxlv5fW5Tp1Eb92BoqVpZjbEF/hu5VcBPKRaxsqXqICwEkaw7kM\u002BwVEJs\u002BJ9uKWEHJDQ=="
@@ -678,7 +677,7 @@
       {
         "path": "System.IO.Compression.ZipFile.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.IO.Compression.ZipFile.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.IO.Compression.ZipFile.dll",
         "size": 55568,
         "sha256": "02983396fb497c224c881fbaa45e365ad6cf2cfd67efcfae0c4d1a915ec318b6",
         "signature": "9l1yfSN7iO9YjO255G7EmUMnZ35txOuXTE0xgvE5gMVXK7tNBz5RGCJ/8DCfUa/lSxOR06ciWI5ux3GRqLi2Dg=="
@@ -686,7 +685,7 @@
       {
         "path": "System.IO.Compression.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.IO.Compression.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.IO.Compression.dll",
         "size": 264504,
         "sha256": "307003a75bd290f92af0040f4f1a9f3ac16a4b02a9ba7d81b86fa9c2fd00e39f",
         "signature": "C2VNnn33WO21Q3NK\u002B/Jr6OrsJKYGzTOhNPk9sMGnPDezOMaFXzhZXuGiAWflsnVPoKC7e2vrwhRzdzVAuGa0AA=="
@@ -694,7 +693,7 @@
       {
         "path": "System.IO.FileSystem.AccessControl.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.IO.FileSystem.AccessControl.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.IO.FileSystem.AccessControl.dll",
         "size": 104720,
         "sha256": "7a4184b7566b51188296ca5a6ce976638434129a592abfbc3996626d8b8561fb",
         "signature": "t14xRMlCMXO\u002B3PjieuisZYeHO0gUABsPyqszSozpomxfmLSllwGerQIx9BL0e3st72xC0iBxyG3fNrtN7ugLAA=="
@@ -702,7 +701,7 @@
       {
         "path": "System.IO.FileSystem.DriveInfo.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.IO.FileSystem.DriveInfo.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.IO.FileSystem.DriveInfo.dll",
         "size": 55608,
         "sha256": "ebe6fefa39f00aa72959f6064b4b6aab2c10f610454149eefc3284d5c09dda3c",
         "signature": "\u002BjUG4AG5zJAHqfYExmPYW3zM\u002BbcGQhDYswQnzvtXjJvrI1FB2QXa647Aps87EQP6qqEcqpeQm3gtVcORDjanBg=="
@@ -710,7 +709,7 @@
       {
         "path": "System.IO.FileSystem.Primitives.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.IO.FileSystem.Primitives.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.IO.FileSystem.Primitives.dll",
         "size": 15624,
         "sha256": "ed8b4826f56aa108a7e69da642752867d5dde6e4971db5aeb058742f97ba8cf1",
         "signature": "chHKQcEaFsLFk6/Aytgljji6m9kUaTa1x/jHe/rgq2YzgjSnWWKexTI56rtAa7zqo/S6Z9UpSyGMXl4dKWJyBQ=="
@@ -718,7 +717,7 @@
       {
         "path": "System.IO.FileSystem.Watcher.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.IO.FileSystem.Watcher.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.IO.FileSystem.Watcher.dll",
         "size": 88336,
         "sha256": "3744e753164eea0ca5c6138ca07f08cc7f01814082b6eb156b539dde2fc63dd7",
         "signature": "ctLKp68KQlZdBLCu9ne7j3S/xWacYoxLx0inGVBbMa6Rz0dnqAu7vrF3/J2LUKIZvo5q1lKwXEax2i6N6UjKAA=="
@@ -726,7 +725,7 @@
       {
         "path": "System.IO.FileSystem.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.IO.FileSystem.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.IO.FileSystem.dll",
         "size": 16136,
         "sha256": "7c9e8b30e94d3cd6a227d49af961a05123543c340c1f5fc4229652a3b9ebbd67",
         "signature": "eBYAYZ/3NP8ge85/r6RM\u002BoPc\u002Bq5g0WVgg9szNz5LIa2X446xdvRy8qWOFV/C9n2JlAtVkhSagifeXT8WbpTFAw=="
@@ -734,7 +733,7 @@
       {
         "path": "System.IO.IsolatedStorage.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.IO.IsolatedStorage.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.IO.IsolatedStorage.dll",
         "size": 92424,
         "sha256": "b178d3f584caa75674abbae04a16c1cda0c6469bba0b69c2e6a80d74a5043c68",
         "signature": "rKRQKBbKlBo0Y8ChKy6/pZC/FVnXdLNj1QM6NpIZQgcraScqBmZczCMn\u002Bg5UM5vOrd5MQ8m/76CAzg3XhNBOAA=="
@@ -742,7 +741,7 @@
       {
         "path": "System.IO.MemoryMappedFiles.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.IO.MemoryMappedFiles.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.IO.MemoryMappedFiles.dll",
         "size": 84240,
         "sha256": "33b3b9bca8d190e31c21f7882dc21f1f69c84e4b7462a27b61c43d6ed37f6187",
         "signature": "GfJJZa7cVJKTvx1TY7mBO3pGPB7T1EAdKhgQyruESNWBhyweF6ZKm\u002B\u002Bm50AJrzjxRfxWY6mYiFD0MmDkJMRnCQ=="
@@ -750,7 +749,7 @@
       {
         "path": "System.IO.Packaging.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.IO.Packaging.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.IO.Packaging.dll",
         "size": 293168,
         "sha256": "49ccf47724861e33f96d857016c057357cae5ec1e322aef64e8172ab94537815",
         "signature": "GryH5C4GYPg\u002BPV4ZPWH1mxK9qJrR2j\u002BYmgnp6aTB/xvJ6nfV5eIOdrU/QAwEFSEeM4LHKOHld38CGTYZg\u002BRaAw=="
@@ -758,7 +757,7 @@
       {
         "path": "System.IO.Pipes.AccessControl.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.IO.Pipes.AccessControl.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.IO.Pipes.AccessControl.dll",
         "size": 16688,
         "sha256": "60c561c3df39e0c79085b3fdf406ada3bca9b9ed8913a706fe3926e4c2dfafd8",
         "signature": "y0l3KGdruqEIsp3UupuwEBIxZe/IX2J4UWIJ7EtJTps4HSpTYE7OVH0TTtoicTH\u002BCEcqGwFXBiFZYtzBlpjdAQ=="
@@ -766,7 +765,7 @@
       {
         "path": "System.IO.Pipes.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.IO.Pipes.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.IO.Pipes.dll",
         "size": 166192,
         "sha256": "99178e296d2c856c115761b5a92a89d7437904eb7c877eaf020b3c4dae6831f6",
         "signature": "4ukM9PiWnDXhv5/Sncli3tCNRDc58N3TD\u002BV2MqybyH4XdY6RZFRnPnF4PMQ0bSqGmHo3NO4t0WcIXvkMWq1HBg=="
@@ -774,7 +773,7 @@
       {
         "path": "System.IO.UnmanagedMemoryStream.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.IO.UnmanagedMemoryStream.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.IO.UnmanagedMemoryStream.dll",
         "size": 15632,
         "sha256": "5d57a6d72b0488b393889bd420622541a30fb317e5a809da128f60197325c821",
         "signature": "91X/ryU96w1NGHSkx1s3wwkUF/cCUvsZGYMnncK8kgXFQx6WD5XDhTHHSZa9rBSwGOETGBy7rF0xmgepziKMAQ=="
@@ -782,7 +781,7 @@
       {
         "path": "System.IO.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.IO.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.IO.dll",
         "size": 16136,
         "sha256": "26178e9f782cd1992284b94047eb0e24ad42282701487da7891398d8ec563b1f",
         "signature": "/kXDg7VPGdrtqGCLE5LIJJfEeTkKOTovgWjpCD\u002B7Yv9a22j6eENJv1voZojMs71ElMGnrs0pADm3417Yg0JAAA=="
@@ -790,7 +789,7 @@
       {
         "path": "System.Linq.Expressions.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Linq.Expressions.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Linq.Expressions.dll",
         "size": 3676472,
         "sha256": "5a7cf4403ea7eceeae34d18d5b496a024bcd05f697b7925b28d743ada6953b54",
         "signature": "Z24uK55biMS/FSw4IUhky/lzO2Vwb4jsB3\u002BMkjNrG9JCV9wIDVfA/dQ72geoR/rRjbFMlHdzY0bDWojy80rUDg=="
@@ -798,7 +797,7 @@
       {
         "path": "System.Linq.Parallel.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Linq.Parallel.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Linq.Parallel.dll",
         "size": 805168,
         "sha256": "27859e3d8b87519aeac95417249d8044b612742415c75e88fb2ca737bb6d13a2",
         "signature": "zXBtjq77Wpn0/fomjrDBQlGzXWG0vv7ALfkxiO9QnVLgrgYLAJ1eaza6n6oFKz28BZUDVvIcBmodGw9hH2lKCw=="
@@ -806,7 +805,7 @@
       {
         "path": "System.Linq.Queryable.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Linq.Queryable.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Linq.Queryable.dll",
         "size": 174352,
         "sha256": "784b7a64f5a6c102ad1f3b209f814b28696856bf709e65a48ed2e162836303c2",
         "signature": "LTgAR4bNwU99u/R7jYQyWRF3ljHV2ZxQotoe424iDr/y\u002B93JAuQtMLVoilTYjGrVxW4KCh\u002Bo8VNjlmzwMrgbBQ=="
@@ -814,7 +813,7 @@
       {
         "path": "System.Linq.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Linq.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Linq.dll",
         "size": 542984,
         "sha256": "01c516324f8d062f57e6a3a32ca48503cacabc8455c304b30c4a49ecc59f20de",
         "signature": "Wu4eWf\u002BrG3i6pFuo6PXvxTkNioo/x5E513yjiYskU0lSWUvRpIeNszE16yEhaBLvxcW/2BjTsMNuL9Ji7jL0AA=="
@@ -822,7 +821,7 @@
       {
         "path": "System.Memory.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Memory.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Memory.dll",
         "size": 157960,
         "sha256": "9a3c726a0fd415df68b98c3d0a0b8b60d48aedde12aabd48b7825432f911a2c9",
         "signature": "/HVUd5C6Lev/e3YJDB8zvDeKbCR/J64gGhLiHI\u002BTfh/FX6ZRbnpVhOfubd1mymWqXtitWf8jWTdtuOXDrcKcBg=="
@@ -830,7 +829,7 @@
       {
         "path": "System.Net.Http.Json.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Net.Http.Json.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Net.Http.Json.dll",
         "size": 129296,
         "sha256": "cc07ba038061484a95c3ee8cea483d1a06ff55e039b61107e423b7c33d9a4827",
         "signature": "iRPn0O\u002Bz65mzXyIvVqQ4h1YXHi\u002BtbSJu0tdov/kHKh6z\u002BmhS/6\u002B8J8vCzR6tLQwIM2RGZdKaUlZ10epe/9TWBQ=="
@@ -838,7 +837,7 @@
       {
         "path": "System.Net.Http.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Net.Http.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Net.Http.dll",
         "size": 1730832,
         "sha256": "6cdb4f0cdfbdf7d64fb472b9f3062e851975b057c6ddddad0d38f10995bad553",
         "signature": "2SnaePyEjWCcjoIgnxM4hUfELNNWajfrxWPuZqH30MaWGD36Is4/zjErDDC/Js1X/O8K6rc3Yf9wYVZp40GzDg=="
@@ -846,7 +845,7 @@
       {
         "path": "System.Net.HttpListener.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Net.HttpListener.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Net.HttpListener.dll",
         "size": 551216,
         "sha256": "1f419683b26893c17b8059bc4428307fd2278c4961f463969d27f5975fb06ffe",
         "signature": "8A2/RDMnbnKNEoqQqWIp5DintIGP3ePpYmjrsI\u002BtXdQYU2bAX0yhO1OhTA9\u002BSli\u002B6ApLV/3E\u002B4\u002BdjFtraWIoCQ=="
@@ -854,7 +853,7 @@
       {
         "path": "System.Net.Mail.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Net.Mail.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Net.Mail.dll",
         "size": 432440,
         "sha256": "5fb0c23c4bda95312abb012023c84d62f6660aaa897aa4777c4fb31917c25b84",
         "signature": "vZD/GL9QcqVWkJJh/zIJS9/lbd4rLet1O6Z1mp0ToZr/Q1D1J6yk2MPFhefC\u002B0DbnPKXq3fWJwNAhDkO0wbRAQ=="
@@ -862,7 +861,7 @@
       {
         "path": "System.Net.NameResolution.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Net.NameResolution.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Net.NameResolution.dll",
         "size": 112912,
         "sha256": "5881ee04ed178ce55c2da71cfb0b3ecff81e72c7f7b17c560c49b5444dd5e4a5",
         "signature": "HspGMI4aY5AEPyysuc/waofKW6FUs/xXGVxkd8mAm07NVD4C2D87Q7hF1ApAJO/\u002BYbT/IshF6kmwbcLqMQs8BA=="
@@ -870,7 +869,7 @@
       {
         "path": "System.Net.NetworkInformation.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Net.NetworkInformation.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Net.NetworkInformation.dll",
         "size": 157960,
         "sha256": "f9a66aa3cf2b6ded39aab8a82e9d52e7b525394a20bc14bc3c004ba8e783ac75",
         "signature": "WXU\u002Bw4kZffWzhNGMi48MJ8KKkRTWNaP10JLSrFWsUCjXNv/gpe16YxLUGJo7zG2PMFvcrjl6cQOh\u002BVcsMOBOCA=="
@@ -878,7 +877,7 @@
       {
         "path": "System.Net.Ping.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Net.Ping.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Net.Ping.dll",
         "size": 96520,
         "sha256": "111f89ab42ba272b34f3b04816841fd4926b7027d693d49fae6538b9e32cb7f3",
         "signature": "VhfUdA1C\u002BXqJfZsluNYk1xR51w6AGOJPSiotzRcyU07Zrd3AI8eR4BqYFcHppjl6aTtUU0du3yPBwbNGqrY/Bw=="
@@ -886,7 +885,7 @@
       {
         "path": "System.Net.Primitives.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Net.Primitives.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Net.Primitives.dll",
         "size": 231688,
         "sha256": "d9ac23bb9aa14949d746a433412c4d0e590a6519a93497ebb18941591b56c30e",
         "signature": "yuaVVCDSHBq8nlaGfPu2lP5zdcP5rPkzNTSFz3CsnVwq6aH4JKo5RMYeVkhWeEcgP4LhqW4hMxxAM5AKd4mDDQ=="
@@ -894,7 +893,7 @@
       {
         "path": "System.Net.Quic.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Net.Quic.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Net.Quic.dll",
         "size": 284976,
         "sha256": "9ee449fd5335d373e644f69a497706132c8c8754b6310627b8cd09ddd3a28a89",
         "signature": "eQ80t5cQM5TpWsYesg2iwC2utJY0pzAHyqD9uvEBFId2cTsg5SGEdCxYOma1k9EmtEBzC2yGSaFV20M4rQU4Cg=="
@@ -902,7 +901,7 @@
       {
         "path": "System.Net.Requests.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Net.Requests.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Net.Requests.dll",
         "size": 346424,
         "sha256": "bb7aacd1af148b6391bde9735a4ff058a27a95fe7a6dbc9c0adebec5667a34f1",
         "signature": "UZ1wC07g6BR709o55aPea6IYU\u002BQ8IPLw7T/0EL3lE7KDu7oDrPT3HeyohQIUjhR2u\u002BYXQN7BmpB2rPP\u002Bs69JCQ=="
@@ -910,7 +909,7 @@
       {
         "path": "System.Net.Security.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Net.Security.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Net.Security.dll",
         "size": 669960,
         "sha256": "24bf5bebaaa84ba724f1509544789af0603d8216cae4fe95c2c9efa6192c4b87",
         "signature": "dliE575vhSI/M29i9JR23fDKOn7ebKXe5\u002BlPTK72sFwFhlBctAmXWo9tnKzTrhqlvupgB9Qq8PC6JtL\u002B9g2yAw=="
@@ -918,7 +917,7 @@
       {
         "path": "System.Net.ServicePoint.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Net.ServicePoint.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Net.ServicePoint.dll",
         "size": 47376,
         "sha256": "119c69088b2433c5d358d86b4eea5125f95c74f3dd6e54999996ef39a2c98db9",
         "signature": "4KaJaZ7mMI9NBqY1vjstL4BuGv7RjgpeVmMPOJ1N8YAJmepoXUo1xBmkFNo5s1ENaq\u002BnSkITXI3AtFEVlcUCDw=="
@@ -926,7 +925,7 @@
       {
         "path": "System.Net.Sockets.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Net.Sockets.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Net.Sockets.dll",
         "size": 547080,
         "sha256": "760f3f4a0d4ca483d472038cb83b93361a9aa4209b4d5ef67c420f0f042b0d36",
         "signature": "giarF2KFYMDzLacybFZWQQV6kmX9hHvhDXeqy/EI6i7lRaHW5o2DLuZxIrgglkY/Z/iY0nCGyXCuRkac373iCQ=="
@@ -934,7 +933,7 @@
       {
         "path": "System.Net.WebClient.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Net.WebClient.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Net.WebClient.dll",
         "size": 170256,
         "sha256": "33053252b3b595b2c8e1d6be958be27c364d52b7870b3843ed7e416a3b33cdec",
         "signature": "zoVa9lyib7cLLLYzie5HFveRMY17\u002BLPQOJOQK4TK4BSyiq5gs/tDkV5TGAGLhbbdiYoEczKS8sDQWVoiVttSBg=="
@@ -942,7 +941,7 @@
       {
         "path": "System.Net.WebHeaderCollection.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Net.WebHeaderCollection.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Net.WebHeaderCollection.dll",
         "size": 67896,
         "sha256": "5071e5c10d341e3f9149b79d769fbcf610dc8e1da04d25f8511010bedb4856fa",
         "signature": "41qALVvIVcpS63p/\u002BWcj3o7MQjRfnEg3u94KphtZ73Vz2rAWX4X\u002BYoo7WGhq4WTA\u002BBUHNa8LEEVMHAlPmKiODA=="
@@ -950,7 +949,7 @@
       {
         "path": "System.Net.WebProxy.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Net.WebProxy.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Net.WebProxy.dll",
         "size": 43272,
         "sha256": "ee9fe755a985aa303e7688019a40222e359685fefb4bd2821e95a33a49e3bae5",
         "signature": "BeK71AT1PVoDrVwJZKv3QgG5LWSvGGYYxqZYxirvc1xiGUut2fHzhv82pJIh\u002B3gqoJmFQGZxmjzRaHP\u002BYbcXAg=="
@@ -958,7 +957,7 @@
       {
         "path": "System.Net.WebSockets.Client.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Net.WebSockets.Client.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Net.WebSockets.Client.dll",
         "size": 100624,
         "sha256": "c1335308f7e300a5a9d0cecf3488a7a298bdd4b4f87d0391e0f36ddf12ba0fad",
         "signature": "w9Jmd72p3USx3467FqaMTYPzbQi86xHLyZWJ2Q9iksOfu5m\u002Bw6N3w6CdIoalwHL1T4RqD1cHmtPmPL\u002BlqtB0AA=="
@@ -966,7 +965,7 @@
       {
         "path": "System.Net.WebSockets.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Net.WebSockets.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Net.WebSockets.dll",
         "size": 190776,
         "sha256": "10cd00eec456e7e1c1c91d643ee99f1190a7ccd5fc85c381a707c4127e02d7c0",
         "signature": "NM8bf10O35Y9ZzoMfR3Ofs5zPmKT56pzBGFmvMg1YlNyd83ERSBS/UAl6MhDvmyjsHOxPCrfZ/cj6eeBCT6rAw=="
@@ -974,7 +973,7 @@
       {
         "path": "System.Net.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Net.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Net.dll",
         "size": 17672,
         "sha256": "3623ee1e2447c006f642708354bcce482ffa700346f76ade44a2bba64f85d656",
         "signature": "V1pSkAbV9p9ooFTCLYQHS2zAYvZDfwRmIXCnDGziE89BibYA2yTcFLFEll2IPmgYwdkSmsfJrqjGpDWBw8MNAQ=="
@@ -982,7 +981,7 @@
       {
         "path": "System.Numerics.Vectors.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Numerics.Vectors.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Numerics.Vectors.dll",
         "size": 16136,
         "sha256": "2f8f3c01747fd96b6bfa43fd762b116faa9c112bb8e643a381a8f5aded6ded18",
         "signature": "eOlyzFYoqHUjxMo\u002ByIKdzWnPcc1XJ4yloCPWfWwPBmZXxcke3B4ucvCj0kPlqKB6PdwyCU1jaX4I7n8ygwcuDw=="
@@ -990,7 +989,7 @@
       {
         "path": "System.Numerics.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Numerics.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Numerics.dll",
         "size": 15624,
         "sha256": "d2234d5a2b1b6a4ee691ac1ca3fc19fa3c49d361e403b63c8bd0e80fc7c0408f",
         "signature": "8bNQNG157nDf8PeaxdRO31Qqv6NKZs7EVykYJAq4slSEKU5Ym3eiVFDMyTNeoBGRHB4GwGMJgEWdQihaEXsaBg=="
@@ -998,7 +997,7 @@
       {
         "path": "System.ObjectModel.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.ObjectModel.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.ObjectModel.dll",
         "size": 80144,
         "sha256": "ae5efe598e5507ca23e2a30c6a62971f11a5e13f4e7809d0a4deef0ed78e461b",
         "signature": "Ztivcl1voGQQE6s9n/DObgQBNlTiXbxTitHdpVgge11R9KvPoPprMxoA\u002BnV5SAz26pO1TrLyk7erSyHGxgVUDg=="
@@ -1006,7 +1005,7 @@
       {
         "path": "System.Printing.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Printing.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Printing.dll",
         "size": 977168,
         "sha256": "efee5297206e7d9614bd3367ce2d30f9f534dd83078a91a1ded57a176cf92289",
         "signature": "8sX/cjsF1xbd1BgbgG7spoB6mEzv6OGWD0UzA51x42HqEPrehow2POO4BWCHIbkYjUOrkvgSY0SztO1GMzXTDg=="
@@ -1014,7 +1013,7 @@
       {
         "path": "System.Private.CoreLib.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Private.CoreLib.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Private.CoreLib.dll",
         "size": 13175048,
         "sha256": "2e21e1ad264783854e394ce2afdafc330639af9387a0557025627eb0426253ab",
         "signature": "pvmT3\u002BdyY1zxyCT/iHC6oapMFGwcrol7w/ufrWrQPJX0WbttNvPSVO\u002Bw1fRUoozd1FedCdCoicZQ3XEK5e1bAw=="
@@ -1022,7 +1021,7 @@
       {
         "path": "System.Private.DataContractSerialization.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Private.DataContractSerialization.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Private.DataContractSerialization.dll",
         "size": 2083080,
         "sha256": "5269ef77a6451aadc4fd2de40a1eba92443f635b75dfbbd6b40ce71e6b819a92",
         "signature": "hXCjAvQwG02LPk0FAbeT5clE4gE\u002BQQbSddda4RasLeA/am3J3LJn5kwI2Ha2eWuZ37cCiRYCVZhmjS6mSjDoCA=="
@@ -1030,7 +1029,7 @@
       {
         "path": "System.Private.Uri.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Private.Uri.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Private.Uri.dll",
         "size": 260400,
         "sha256": "f1e9986e588153ea3a7edc490ae84246d4dc27d121ed4b34c4317f4a588ceac7",
         "signature": "26d1uT5EY\u002BA9\u002BDX1MWHIEblaPkr6KaO6BWkiXgtRirpD1BzIjMHJV4SBtguwFbb25SPhbTrXqe7K\u002BTC2BLLzCw=="
@@ -1038,7 +1037,7 @@
       {
         "path": "System.Private.Xml.Linq.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Private.Xml.Linq.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Private.Xml.Linq.dll",
         "size": 403728,
         "sha256": "4b46db275527f991835969e07c1b0896002e528440681c7ec8ae6891f0c8d867",
         "signature": "hw98UGOdv1RGFlcJvOU1SF871Arygus\u002BKQFI4Vah/2mcf8mlxMeLIeYr88sgedTDiZ2rFTqCL\u002B9\u002BoqXtk42bCQ=="
@@ -1046,7 +1045,7 @@
       {
         "path": "System.Private.Xml.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Private.Xml.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Private.Xml.dll",
         "size": 7997704,
         "sha256": "c2f9b13670b732dae8167f37ef9a25179a2aaf3cbfb1e44cd4b0998b19a7a76b",
         "signature": "KKFDIGYKicPPu0jDvaBlSUXX2Y/HlqAFmw9QyEjLfrvzpJsF5anRlUeKoxW/5KPCj\u002BsoRA6AC2jHKLzk/Kb/DA=="
@@ -1054,7 +1053,7 @@
       {
         "path": "System.Reflection.DispatchProxy.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Reflection.DispatchProxy.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Reflection.DispatchProxy.dll",
         "size": 76088,
         "sha256": "e58bffdb839bb291507e3587e154f976f389a56f8db4ea18ebd3c71b20060777",
         "signature": "Zs7VPIoFXra35Mv87oqFTtQTEsRo2W7nYjzHl7EcaT53kLGCOYLw6jhq0visGkxs9HFJaEaFXmEYDkcBofyLAg=="
@@ -1062,7 +1061,7 @@
       {
         "path": "System.Reflection.Emit.ILGeneration.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Reflection.Emit.ILGeneration.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Reflection.Emit.ILGeneration.dll",
         "size": 16144,
         "sha256": "bbd18e55e45a97891112ecd106e54c3fc4c9ebe9c11d9c541271ce9137baf4ad",
         "signature": "6NSLF/vgg\u002Bi0t5EwW9PxcBMsYlkfhTEltY2GOe\u002BU1l1Scoct\u002BSeqjB1zBS1VzPSZCmTIFlcufvBBzM4vrDt7Dg=="
@@ -1070,7 +1069,7 @@
       {
         "path": "System.Reflection.Emit.Lightweight.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Reflection.Emit.Lightweight.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Reflection.Emit.Lightweight.dll",
         "size": 16136,
         "sha256": "12139fa2b57410fee7f253f74f597690faa7f427ba2047ddf7d731866c98fa80",
         "signature": "Cz22sCRgtORcwI5wj5T\u002BXJHiNa4wQxC\u002BJ9\u002BsFQ/xMptVxKSqnTwWFUZT3iJsHR8fKlIWj5PRtAl0TvqeXCv7Cg=="
@@ -1078,7 +1077,7 @@
       {
         "path": "System.Reflection.Emit.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Reflection.Emit.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Reflection.Emit.dll",
         "size": 129296,
         "sha256": "b8d065aa28dd8d30f77e9acd0c85ffc22c3aadec547b14b05216755506d5aa29",
         "signature": "NAEfiKrD9rPItNUMbI0bmFumZ46ekf8/AyFhqMqIvpssNiPs5/4N9t3S0l2Nta3rlzgjsxPQxTysewJO5qqUAA=="
@@ -1086,7 +1085,7 @@
       {
         "path": "System.Reflection.Extensions.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Reflection.Extensions.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Reflection.Extensions.dll",
         "size": 15624,
         "sha256": "01d6eb5cbe269d17d03d7933481656105d913a27c4794ad94c4488082667b4c3",
         "signature": "5igm//e5QOV3QlqXUvdjP/myUbtxFIT4hnHJrxXGEUX94bvy7\u002BUT9SUTFcg8Ub80mN0Mqx3e\u002B2FnY63cS7WGCA=="
@@ -1094,7 +1093,7 @@
       {
         "path": "System.Reflection.Metadata.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Reflection.Metadata.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Reflection.Metadata.dll",
         "size": 1116424,
         "sha256": "22a16ed1180d0265654b211071e12bfb4ec41edb4fc15366a354366d9e05dc6e",
         "signature": "gEYQIJJrPo6MZDdono1BOoDgR1Qo/sdh4DGc3So/oy51pLZtlrF1q/k5bYC\u002BBvq\u002BGQipliI0ssgP0ylwh4JpDw=="
@@ -1102,7 +1101,7 @@
       {
         "path": "System.Reflection.Primitives.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Reflection.Primitives.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Reflection.Primitives.dll",
         "size": 16136,
         "sha256": "6d8674021948da6ea984f0d0c6c4d55da1cbb725a16353708530775ddc931426",
         "signature": "/458T9/mYmLvwC/ljtK4ut9LabRAexu3NNpjpurnBHGTP3Zp565eY9XpAV0x81Ko6I890p4oAo7rh21ZOqZHCw=="
@@ -1110,7 +1109,7 @@
       {
         "path": "System.Reflection.TypeExtensions.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Reflection.TypeExtensions.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Reflection.TypeExtensions.dll",
         "size": 43272,
         "sha256": "7163b2dad8f6d553d4f50216f0d225e972a458671898cf2d33fbdc180d4856b7",
         "signature": "Gw0aYZjTnsEzzy0JLznXcTnQfxiGmPW6CeXGiS4xlof3jx11YhihNVXB/qMtGuOFuuw6TRXB744HqV4D8cboCQ=="
@@ -1118,7 +1117,7 @@
       {
         "path": "System.Reflection.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Reflection.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Reflection.dll",
         "size": 16656,
         "sha256": "2d7fb4b0ee407fab863041ab9d0487d4d79d335806e69d2b45720e0c5625fad9",
         "signature": "ED4aaNTBcsL0dzQGEB/l/KpayxarTm8mJOAfTsj1fcN9WguPgZWQ12u5Wr7DdhYCx0g/s8tmAkBENXPgiJN6BQ=="
@@ -1126,7 +1125,7 @@
       {
         "path": "System.Resources.Extensions.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Resources.Extensions.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Resources.Extensions.dll",
         "size": 137480,
         "sha256": "231f64db8ca1383c51dda1b68aeaf3329ea38eb0116e2277606f81b4c007fb73",
         "signature": "AngXjEuhjx6FiqDUg3qSesQEkK5fBx41Pz8rMycfug93/mjNfIzNs1pfospcCwrHvzBQEzRS82h6o1IXIh7LBg=="
@@ -1134,7 +1133,7 @@
       {
         "path": "System.Resources.Reader.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Resources.Reader.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Resources.Reader.dll",
         "size": 15664,
         "sha256": "750496bf323b2afbcccb5df85e03b44d5a4c3e2996110b7aec395fef8f5b1fe6",
         "signature": "9713fK\u002B9UDe1H2qs5REEA8EAbGJdEQJfpJFCeHhJOvV2WFd1Gl\u002BclMV1x6OXVVQMllksbci9H/\u002B13mALd90\u002BAg=="
@@ -1142,7 +1141,7 @@
       {
         "path": "System.Resources.ResourceManager.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Resources.ResourceManager.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Resources.ResourceManager.dll",
         "size": 16144,
         "sha256": "e774f34ef8177ff3e0d34195b507ac1609ebeb1a68dcd2072444fe348d900e9b",
         "signature": "u7UcC/RQYnM5z5woW7zi7mXvcdkmRX4pvTee/EY9E7/jmmkhIq02e2frg6buFDQgJ\u002Bl6wJRFk5aHZpNX7MMhCg=="
@@ -1150,7 +1149,7 @@
       {
         "path": "System.Resources.Writer.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Resources.Writer.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Resources.Writer.dll",
         "size": 51504,
         "sha256": "e58cf2bf46e3d55084b4dd8279a0af971ca503a4e2e1c46389b019e7d199019b",
         "signature": "iOgNnjt0UDp6x\u002BZl22Q7f1zevYqt3IJZi4HfutEfTZG2k4IcsK8Vy/FKP07uvpzjqLMIkunPEgPclWmTuQC/Bg=="
@@ -1158,7 +1157,7 @@
       {
         "path": "System.Runtime.CompilerServices.Unsafe.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Runtime.CompilerServices.Unsafe.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Runtime.CompilerServices.Unsafe.dll",
         "size": 15624,
         "sha256": "74b3958f30f32a03edf660d8c0db50a4ac4a58937340acdfc1ad8b796548cc2e",
         "signature": "nJMhqTpcrAsI5Q/b0BHo\u002BiPDcMzGosVOm58j1iJvZaSKqWA563fNgFVs73FiFPxNVi8AgphGoX0GGCziG440Ag=="
@@ -1166,7 +1165,7 @@
       {
         "path": "System.Runtime.CompilerServices.VisualC.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Runtime.CompilerServices.VisualC.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Runtime.CompilerServices.VisualC.dll",
         "size": 31032,
         "sha256": "560dd7d4a61331120571b1779074119efb25e5ed37858792474c713b8dfd8344",
         "signature": "GGo6MGeDC2uu63DTeIcRCRsliSfBvwkpUkpD1ZSkj2Z55OCwihkziH7\u002Btl2IVUDrfqi5vzf\u002BQC\u002BcQGRviT37BA=="
@@ -1174,7 +1173,7 @@
       {
         "path": "System.Runtime.Extensions.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Runtime.Extensions.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Runtime.Extensions.dll",
         "size": 18192,
         "sha256": "f9efeb423cf180b5f264ebbe91babc8e5ac81151be42706b0f498ad9079ddbf4",
         "signature": "Rcn4grAgtRsazNPujS2YiizI1KsSpbfyfuxacK44ffeFXzwskKY9dYIs3DqxxpXZDuPWQLtcuJ/rt30ssFsWCg=="
@@ -1182,7 +1181,7 @@
       {
         "path": "System.Runtime.Handles.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Runtime.Handles.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Runtime.Handles.dll",
         "size": 15632,
         "sha256": "08319f4c170d4a1cff2c51d5bbe273ac4ef35ef1e0374dc49d5516eac6ae6e1a",
         "signature": "AK\u002BwT7X1xH8QTUuDv0F161giIFcY0NbAk7IpuoTHZJ/qZ48kAeZzNCX7epzrfQJXtVIpK8My2hzIBvhUpkNHAg=="
@@ -1190,7 +1189,7 @@
       {
         "path": "System.Runtime.InteropServices.JavaScript.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Runtime.InteropServices.JavaScript.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Runtime.InteropServices.JavaScript.dll",
         "size": 51472,
         "sha256": "fcebfba163b6cdcb2a13d35d79184905670a0519618f1654bafa45e1578a541c",
         "signature": "5zywmD5iyibMQpLZ/J5yZv\u002Bl\u002Bi5oyTbmaCAZhiF2DIT9HltQTHg/eSF8DlzHmDz9GPhgAjmz1KqX9yWkN3XOCg=="
@@ -1198,7 +1197,7 @@
       {
         "path": "System.Runtime.InteropServices.RuntimeInformation.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Runtime.InteropServices.RuntimeInformation.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Runtime.InteropServices.RuntimeInformation.dll",
         "size": 15624,
         "sha256": "6446eca5107ee6780f9f3a1123655cdbf0cce2ac16e57b446eb575f4056480ba",
         "signature": "k2Q8mS\u002BF1zd8qPBd5tYC6Ecxu6GNfWwTj2nXyGaxZB6/0gyBMdxzRnmCkIyADOzFcq73b6xWlFRK3lXCGoCjBg=="
@@ -1206,7 +1205,7 @@
       {
         "path": "System.Runtime.InteropServices.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Runtime.InteropServices.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Runtime.InteropServices.dll",
         "size": 96520,
         "sha256": "03426065bed16593440242ff29c625824a4e81c64bccf176edca9497885d4f42",
         "signature": "\u002Bo9w36rCuGRkec6FqyUzkqqkKE0dTpUXaHTH5eZK5v68yK\u002BqMjiOwps3Zn\u002BHPD9gtAPA8DRcQxIFP7jhhUJZCQ=="
@@ -1214,7 +1213,7 @@
       {
         "path": "System.Runtime.Intrinsics.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Runtime.Intrinsics.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Runtime.Intrinsics.dll",
         "size": 17168,
         "sha256": "a8125c44d7a91d6dde6151ca1386e62df165727dba5d31a74d133ee0c82c307a",
         "signature": "jkfcSW5KMFYNnN4H0RAgg7jwCZ652Fbtoomj6PWhVT\u002B6GQS08g78VK1JeshD5WIdy4nA6VdneWBkgy\u002BrcHqMAw=="
@@ -1222,7 +1221,7 @@
       {
         "path": "System.Runtime.Loader.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Runtime.Loader.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Runtime.Loader.dll",
         "size": 16136,
         "sha256": "b037644e6d16e5e4e59b50b6a4db4c6f1c909b5fe075ad3085b19422cb42be10",
         "signature": "uPQH9g6oFi3j8Qj/Aj7c4wNEdzltm9UjDJmg0yYR5/bvd0Qeqj9ZesN6M7LDHFNCtRYLjQ0PWpf6jg\u002BrIEQjBg=="
@@ -1230,7 +1229,7 @@
       {
         "path": "System.Runtime.Numerics.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Runtime.Numerics.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Runtime.Numerics.dll",
         "size": 329992,
         "sha256": "3bc03af50d9c1781f4dcdf0aea4ba03b35b992d90bdc95cda93f154887a3ab2f",
         "signature": "kXITaxTpZT\u002BfpYZpScuQk8p/vYThc3MxMBbW4D38/yEiSPzGn4dhSXu57pPFMdaBYtkS\u002BA7btwmcQOBBLs75AA=="
@@ -1238,7 +1237,7 @@
       {
         "path": "System.Runtime.Serialization.Formatters.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Runtime.Serialization.Formatters.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Runtime.Serialization.Formatters.dll",
         "size": 309552,
         "sha256": "7b7cea8526adb0fddfd1a364b0ea40ca87f90d61aebcd2320cd67140d702290a",
         "signature": "HX4o4mqJ8Dmc\u002BH54r49J92BJIGdJLxZTxwBZjj9QJyBXF0xBktTWUfu7O7nQNU8poHuLXZz3ZgM7GMWkpAonAQ=="
@@ -1246,7 +1245,7 @@
       {
         "path": "System.Runtime.Serialization.Json.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Runtime.Serialization.Json.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Runtime.Serialization.Json.dll",
         "size": 16184,
         "sha256": "be5c9572d7371d55b2dd3f31252724fd34056ea5e23dfc8e21e2b844a953b8be",
         "signature": "IHgWQUCHJSHqPMIPsi80dB/mvRyXMrrFjz5PHTWdcxILZ2aV/jTbrJPgeqaekh3DyxUuX\u002BLfpkg292Z\u002BiUSECg=="
@@ -1254,7 +1253,7 @@
       {
         "path": "System.Runtime.Serialization.Primitives.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Runtime.Serialization.Primitives.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Runtime.Serialization.Primitives.dll",
         "size": 39176,
         "sha256": "f825fbb3d697a5185e34e982d4b4faeed3853664939b1f412a19cc4ff8460130",
         "signature": "GWUldzlb209k86rIRx2ihzS0WcmanerzvPvvGyZDH1StJaCgtnU0JkHEFbHHf5tgJyOSs9UdC18kzTIYUg2ACw=="
@@ -1262,7 +1261,7 @@
       {
         "path": "System.Runtime.Serialization.Xml.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Runtime.Serialization.Xml.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Runtime.Serialization.Xml.dll",
         "size": 17208,
         "sha256": "74ad7f63bed00f4b48ec8cf0cca09bd9cc3b0f447e876acad8106704f0b7ad9f",
         "signature": "wrYkpWYsRr26QwD\u002B60jyEtKjItzf79NyWc2n8fYAv9z1PrgcQPNaNeZdyFmqKdDM86iHYxJO3d9XGoMdze7NBA=="
@@ -1270,7 +1269,7 @@
       {
         "path": "System.Runtime.Serialization.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Runtime.Serialization.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Runtime.Serialization.dll",
         "size": 17200,
         "sha256": "5454294bca229b5065080be78dbaa6f998c39e2fb19dea9b5f9d105ca527090c",
         "signature": "Mbqc35q5FVlx/gLkg2N2A\u002BIY0cLjF\u002BxOIQu2FZPHGN2/xSOWsIrOQEQn8uRzIQQFs6r3qYMZTaKMLMoC/IhJAQ=="
@@ -1278,7 +1277,7 @@
       {
         "path": "System.Runtime.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Runtime.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Runtime.dll",
         "size": 43784,
         "sha256": "5578c98568873d24cb60da7c8a4f45dcc9f99f9fbc67f4b22da6e2877b6b72df",
         "signature": "R1Pz9vPiCDOzfNepi05V4hLq9pN4tgXM5VTW165pl43peG8x10pZ2qna945QkYwajoyoKKE/zXmn0py4cf2OAA=="
@@ -1286,7 +1285,7 @@
       {
         "path": "System.Security.AccessControl.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Security.AccessControl.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Security.AccessControl.dll",
         "size": 231688,
         "sha256": "739e91d855410508698ac22d28cea253b5d8074774c5d47a5ada8f2a4dccd4ca",
         "signature": "5nCuHYZeQjb0/o/kKQFc3UK5j6emDq6IQ6CbJRLKpIigmCfjsQgxES/xeSC5hjLoD9VQq0nAD/M9cExEwohyAg=="
@@ -1294,7 +1293,7 @@
       {
         "path": "System.Security.Claims.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Security.Claims.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Security.Claims.dll",
         "size": 100616,
         "sha256": "89e029a71e629ddb9f7eb1e065447c7841c82ba7b73293b7c3921486deb2e084",
         "signature": "wDQe5ryl7ZhjndL3qCRZNLIlyHe9ouh7C0sjwKAa9qzWC5uIp3G6MKlds0cHoLvtQmRNZ9Txby0Dc6Kv5C0nDA=="
@@ -1302,7 +1301,7 @@
       {
         "path": "System.Security.Cryptography.Algorithms.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Security.Cryptography.Algorithms.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Security.Cryptography.Algorithms.dll",
         "size": 17672,
         "sha256": "f0c52f5dfccfa4dc8ff80e3fef34f8ad76f1eee3c047c05cb69c2fea47f1dbdd",
         "signature": "Eb/kpOO3zevFQU0rEHWNHnFd3PY5WVGP8jcJ8cmsX/qCAGRnuv1u93o5LILuBRf2RCPc2ax\u002Bh9J\u002B3sqjg9bGAg=="
@@ -1310,7 +1309,7 @@
       {
         "path": "System.Security.Cryptography.Cng.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Security.Cryptography.Cng.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Security.Cryptography.Cng.dll",
         "size": 16688,
         "sha256": "f8d571d4b19b7a1cd982578a369273a703398aee943b560317926fe357bcaf8c",
         "signature": "/BXLEBq\u002BduiPwBvLRrCvCWk86keYPkrLrFCNM7/cqAj2Cmp327IfFmjhX2CoZ57DIOz1Yk93ZrXZTqwNB7RqBA=="
@@ -1318,7 +1317,7 @@
       {
         "path": "System.Security.Cryptography.Csp.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Security.Cryptography.Csp.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Security.Cryptography.Csp.dll",
         "size": 16176,
         "sha256": "23644551a83ed3360a9f08a8b3d3af33fc96c44242e3979e9dbf4243f4fd6e4b",
         "signature": "JmOTewrfg476CVOHBVo8d2bJkdHD3Y/4Cr8yExwQXwM84Ye4RPlW\u002BA4KS\u002B10D4MouUgttYoVe81abLPRdjr2BQ=="
@@ -1326,7 +1325,7 @@
       {
         "path": "System.Security.Cryptography.Encoding.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Security.Cryptography.Encoding.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Security.Cryptography.Encoding.dll",
         "size": 16144,
         "sha256": "3183f17113457c4b8c6a2e66704c31b4c330d17ca9f30a00613a64645892fa20",
         "signature": "bMgWpVxJsItl3IFpjtalDpkfxlO5\u002BhvBbTalZAIJI77j5Zh12dLaKuPabsl\u002ByUuBBok\u002BSlI7r4QUA1nAA89bAQ=="
@@ -1334,7 +1333,7 @@
       {
         "path": "System.Security.Cryptography.OpenSsl.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Security.Cryptography.OpenSsl.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Security.Cryptography.OpenSsl.dll",
         "size": 15672,
         "sha256": "7ee54e3bb92cd5e7545f46517ae5236fbeb104ce8c9c13db940696c95e90f42c",
         "signature": "wgY3x4R9NzEnl1H98aP\u002B8M4IUgSfmmIXxn6LJBiC3qY4KSK21\u002BX6WCWJ3JNNsd849CWLjdYFJyFcMPO0onuJBQ=="
@@ -1342,7 +1341,7 @@
       {
         "path": "System.Security.Cryptography.Pkcs.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Security.Cryptography.Pkcs.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Security.Cryptography.Pkcs.dll",
         "size": 760080,
         "sha256": "ce51f73d55c00b1132e823b6a3d5de7cdeac6999ffc4330fcec527d5f23431a8",
         "signature": "TT\u002BeisrNM2OcfqFQ8WIFxavs2Zcq7jxq60gzfwkv/vuVRn813nBJsH16t9NWIeIIPdQh8b1S6hyxWbFcQLCdDg=="
@@ -1350,7 +1349,7 @@
       {
         "path": "System.Security.Cryptography.Primitives.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Security.Cryptography.Primitives.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Security.Cryptography.Primitives.dll",
         "size": 16136,
         "sha256": "49d73e54d25df44f1b2fe0751a7b426b7ce4232bf3a3e9ad5c9aeb3cd6da657a",
         "signature": "p7nWPTgxXJWQdT8VBY/HQN\u002BBGOKddTjWepheJ/tdiJWg6wByvn/Ve\u002BTNfZj89o3uVZRo1ntLM4/NT7ydJItbCg=="
@@ -1358,7 +1357,7 @@
       {
         "path": "System.Security.Cryptography.ProtectedData.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Security.Cryptography.ProtectedData.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Security.Cryptography.ProtectedData.dll",
         "size": 55560,
         "sha256": "76730c2585ab9906ee07a2e79985a4d3540ed6494fd0dc3c07e2726df5c42d26",
         "signature": "/20HQtRoeAGllreW2ZhcAOcIFWAhRfESR9Syd/0A1Ek\u002BeOpuGs5phL4Z95W7IBwrsolT4ZaL1/yd/9mcpkNVAw=="
@@ -1366,7 +1365,7 @@
       {
         "path": "System.Security.Cryptography.X509Certificates.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Security.Cryptography.X509Certificates.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Security.Cryptography.X509Certificates.dll",
         "size": 17168,
         "sha256": "04736180cd527f3be693185412d382f5e65d660e7944856325ca5b6fd688c138",
         "signature": "OxepGV1XtbqaE1aPLKeEZgQcJp/xDGx9u6fz/KmwOldz\u002BBz0zy9sNeyYpsqZpiwpNWdffUeMwFcniyU/xOG\u002BDg=="
@@ -1374,7 +1373,7 @@
       {
         "path": "System.Security.Cryptography.Xml.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Security.Cryptography.Xml.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Security.Cryptography.Xml.dll",
         "size": 456976,
         "sha256": "a77ad8194fd4e12df2d49fcc05c20192b4ca54eb52c7a1d34bcfe32c1ed65201",
         "signature": "512AFU3cOwxSSnJNf0tcXnjEuNIdpzAFeGPZ3PkfUu4MxMRLo0fRkHChzxcIy\u002BwQIsmMWcz6eVToWVw\u002BYKlxDw=="
@@ -1382,7 +1381,7 @@
       {
         "path": "System.Security.Cryptography.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Security.Cryptography.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Security.Cryptography.dll",
         "size": 2050320,
         "sha256": "660f99a304db5190c9280894c7ddd6030286b418ec2534b9b9a68fa2345cec09",
         "signature": "1Xojuk3b/SiX2CSjdwiEFhOw/bPPG0biH5VeSXceqQmbqy4929YieAGD9AJ0DZpZHPByKefqqSGkd89PJTHNBg=="
@@ -1390,7 +1389,7 @@
       {
         "path": "System.Security.Permissions.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Security.Permissions.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Security.Permissions.dll",
         "size": 186632,
         "sha256": "0d7b3095dbeec1964febbdb0de4036ce0d824ea4ad7e6369906e0aa11e487173",
         "signature": "269DJrTSA0RprAr2\u002BExhUmFfo8pu6hzmBOTAImwKfeDSEMVkA8EAmrH0Kanpre8Abjkfwkf6A2hSAu0lvq8ADA=="
@@ -1398,7 +1397,7 @@
       {
         "path": "System.Security.Principal.Windows.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Security.Principal.Windows.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Security.Principal.Windows.dll",
         "size": 186632,
         "sha256": "f9c57103eff6b1ff43f5bc1c36158c0deec9acbad7ca2932d23b202d689694b1",
         "signature": "0gKMilBaf2LUmYGQ3NS71QRiozqhg/A14KYGWPkWK7YEcVUeW4tiVRPQ2ud8m6z8Xs3MZ/wB2L8Nl3jhWmjDCQ=="
@@ -1406,7 +1405,7 @@
       {
         "path": "System.Security.Principal.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Security.Principal.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Security.Principal.dll",
         "size": 15624,
         "sha256": "70cbaa9a4f4acf51f12b55789d76915e9f7d731de6eae883736395e00d320207",
         "signature": "kV\u002BRiGoaxbPuQ4G2XVKvd8TfESq6E8Ml2dJxp9UAELcbo6IaeyNEikS0wGi8iqH5YGA29nLe46v/j2ckwT8ECQ=="
@@ -1414,7 +1413,7 @@
       {
         "path": "System.Security.SecureString.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Security.SecureString.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Security.SecureString.dll",
         "size": 15664,
         "sha256": "a7a7d9440b450b3d9bea61aa8c849eb3007a03869e9b6678bfdcfdf87f11b3eb",
         "signature": "NNSITP7XAL2oOZvdIEwKcFw6fJmQzZ02pPAiEYwHqcMJcJek11tyKBb\u002BBvDRmeDACiYquayKEUIKD\u002B\u002BUpspuBw=="
@@ -1422,7 +1421,7 @@
       {
         "path": "System.Security.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Security.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Security.dll",
         "size": 18744,
         "sha256": "914e5c27cb9e262f490817ad9cc526c64868a3ad6fd527382cb01a0eacce7290",
         "signature": "nqdDXEnFGk5EfBZaNSwGoV9nYoPe\u002BPtmSa/EydJMZ9qfm7TtIbifTluFC6ceTxXA1FI9MOJwe1rXqxUWhfJsCw=="
@@ -1430,7 +1429,7 @@
       {
         "path": "System.ServiceModel.Web.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.ServiceModel.Web.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.ServiceModel.Web.dll",
         "size": 17200,
         "sha256": "166fd1e73d3519f23f4d6d710b67ed71a044cfcd8e5d71a635eadf419deb4b43",
         "signature": "WYCsQkbrc\u002BN03MQuV4oLt5kQ8Obm3iRAhGJICon/Wr40jFoB3WC2a354IViittIDl4k46KOO9kVBfjKk2coVCA=="
@@ -1438,7 +1437,7 @@
       {
         "path": "System.ServiceProcess.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.ServiceProcess.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.ServiceProcess.dll",
         "size": 16184,
         "sha256": "3fe5a40f7011f061fa029f11c2f87c691f6f1ab6f352bbe3b4e00981e705db81",
         "signature": "qBnzV5PCOv1ErhD7jpeErWpKyb2CPAsqf\u002Br2v04D5n/erpacoPZYjD83py1TaSJP9cTbT23q\u002Bvo5vYAquZFnDg=="
@@ -1446,7 +1445,7 @@
       {
         "path": "System.Text.Encoding.CodePages.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Text.Encoding.CodePages.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Text.Encoding.CodePages.dll",
         "size": 862480,
         "sha256": "47fa02d3941ada849ee130173bfd8d5b5a755f587553f637e6052db96540e45d",
         "signature": "Nafph\u002BAvPGt144huuWdHw7hy63FY10gGjmFN7F/06rrt2ZjrwOoHC8Kt2UU8o2OQS9Wuqo4sBQspR0S8MxTqCg=="
@@ -1454,7 +1453,7 @@
       {
         "path": "System.Text.Encoding.Extensions.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Text.Encoding.Extensions.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Text.Encoding.Extensions.dll",
         "size": 16176,
         "sha256": "ee33c60bb5f87501c6bcdbfb68784ffc5f12d28e9860a313a9e1e95f61ef465d",
         "signature": "6H6lD\u002BLJgfDMCTc0pS7pNGHBEEns9Wu0SvCCOy1z3JB6a/pR3VG3ww75V1L3IEUdrjZJu20cA20Q4YgNg9AJCQ=="
@@ -1462,7 +1461,7 @@
       {
         "path": "System.Text.Encoding.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Text.Encoding.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Text.Encoding.dll",
         "size": 16136,
         "sha256": "e7d772aaf45c56e2d67eec8920fd65adc1384bea1698b30af5a0af28c02e9acf",
         "signature": "2hlGwnkGV47DewoufB9v2LFZXwQ9b3wQe8tenRj1/uitmAPVoAUF7MzOaOUqA\u002BvDOD5W/AJ\u002Bc8ctjFEwrP/eAQ=="
@@ -1470,7 +1469,7 @@
       {
         "path": "System.Text.Encodings.Web.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Text.Encodings.Web.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Text.Encodings.Web.dll",
         "size": 133432,
         "sha256": "822c0f89469672a0e49ba5521f04b69bba29109ab8b94c93d8446f7d6df05bd5",
         "signature": "6FmPGen9lOUdlV/RXEggL7BFdRQ/kRTpJnwvtB7Y1NgpPC\u002Bkn855rLUvJOvS2dEiyIJNG1a8BdJFQnHhy6qiBg=="
@@ -1478,7 +1477,7 @@
       {
         "path": "System.Text.Json.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Text.Json.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Text.Json.dll",
         "size": 1501456,
         "sha256": "10ac33db068ec8616c2b8a0d5d7623f91b323e2e3e5119462e566c7ecaee9ed6",
         "signature": "Pg9JnRa3G/JH4RB\u002BgJL08i6rAIV1ANulsoEYycXWcrq0o4tWs4DIjRSgCezPf9XRAbxokhI4e02Xesz5d7iZDw=="
@@ -1486,7 +1485,7 @@
       {
         "path": "System.Text.RegularExpressions.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Text.RegularExpressions.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Text.RegularExpressions.dll",
         "size": 1022216,
         "sha256": "9480c2bfcc6414858675182a54b885e03417b55d4b5e52ab5eda58658a4febed",
         "signature": "Hv32mHLxzI21JoaoDKRdiAyhXphIuDfsL/sqwDbUZRS\u002B9lSAdZN1DFxPi/1hQsx3f8p2VI70MjkZyt3a5TtoAA=="
@@ -1494,7 +1493,7 @@
       {
         "path": "System.Threading.AccessControl.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Threading.AccessControl.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Threading.AccessControl.dll",
         "size": 84280,
         "sha256": "3676c89a11708529630b83b027bc91f288fc8c3c52b68f7dd908bb70e2c9f4f8",
         "signature": "J8FoU2JqBg9zb0SJCRaNoDjbzYjSC8Dbb7O42GJhkbm3uqLBKLNj11lEA9GCbtU33NjsRV3kTPpkfejK9KkIAA=="
@@ -1502,7 +1501,7 @@
       {
         "path": "System.Threading.Channels.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Threading.Channels.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Threading.Channels.dll",
         "size": 133384,
         "sha256": "a5b18d1e26bcb25d38a776146346de2c9accbccd7997ad86880f37f28e8f3970",
         "signature": "ZLvtxC2tRULs3bwF9J/3XPMcpMcjaD00K7m0pMUdxD4KhRS/AbDECxfDkvgBWEwL2dXLhJ1nHTQ5KczizDE9AQ=="
@@ -1510,7 +1509,7 @@
       {
         "path": "System.Threading.Overlapped.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Threading.Overlapped.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Threading.Overlapped.dll",
         "size": 16136,
         "sha256": "a456991a45dcde4a43ba2647a3460bd8aee43cbdcb19b622fb63e93cc117de5f",
         "signature": "nOZiH3NVPoHRXcwblqFOOqpcHclicnnV9Rs6bU/QSRAavF5NHfAUgWybFwTsJG8yRooBFWf57W69Dv\u002BCfh\u002BUAg=="
@@ -1518,7 +1517,7 @@
       {
         "path": "System.Threading.Tasks.Dataflow.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Threading.Tasks.Dataflow.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Threading.Tasks.Dataflow.dll",
         "size": 489744,
         "sha256": "a367aced029e92d6878543bba0f52f2a77e2f15d7823b78948ad947a98f03ab7",
         "signature": "tw339/DnA6scZMLZranYhTthCZPY4UEdK0yUiQSiinRvcQfGRSJlIbyJJLz7UUeXG01l3LU5WI\u002B5iUPuRTWwAg=="
@@ -1526,7 +1525,7 @@
       {
         "path": "System.Threading.Tasks.Extensions.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Threading.Tasks.Extensions.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Threading.Tasks.Extensions.dll",
         "size": 16144,
         "sha256": "29753563178e23f9cc8740380fa05382d5db35da3c61149919c3bab57e28d8ed",
         "signature": "TEknmopSWf4HiLOLowHNNvprymuGZCbGckvBEanM4s2/i\u002BefczkfxrdS6Is1lqR9Dd7MsMxiaFtqEZKiuzmYAA=="
@@ -1534,7 +1533,7 @@
       {
         "path": "System.Threading.Tasks.Parallel.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Threading.Tasks.Parallel.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Threading.Tasks.Parallel.dll",
         "size": 133384,
         "sha256": "d07588adfc6123c2f3cc9291498dda63c7499c1aba407928f51d1b5d7e4da042",
         "signature": "6y3C5MDXRHh4yiou4EQGT/cgZFjiNgBcNfuskOaTJDAG8jpHZw\u002BINB0tzxSQQknuqO7YcOkkaR0UIgLGNIIPDg=="
@@ -1542,7 +1541,7 @@
       {
         "path": "System.Threading.Tasks.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Threading.Tasks.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Threading.Tasks.dll",
         "size": 17160,
         "sha256": "563692084c1873c68797896f296d58f8f22928b3eb450b5e704e5fde9743b215",
         "signature": "j5nEvU8agfMNNgqMNAEMsRg40tFkM3NwFxINQqOw3/Fyz7IHXvD\u002BPd6BkTjKK2m3ZIrPCw52LQ5MYvtcuFqwBQ=="
@@ -1550,7 +1549,7 @@
       {
         "path": "System.Threading.Thread.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Threading.Thread.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Threading.Thread.dll",
         "size": 16136,
         "sha256": "e6fb545d4e6cf63f4f8f1e680f77ec6e699fe41a78f271b09606affb372bf1e3",
         "signature": "cRi8iJk8X8sl/pDWa6GbU0PP2fXnnd\u002BTLeI68QeiEv3mfvsBYh\u002BQRBkseLmMUryxX\u002B8ZXxMFhMd9PmQ7iFwzBA=="
@@ -1558,7 +1557,7 @@
       {
         "path": "System.Threading.ThreadPool.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Threading.ThreadPool.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Threading.ThreadPool.dll",
         "size": 16136,
         "sha256": "fbb0b6498afeecc435a72963d191ecd09b3b9564f54c5cad68699a0f44ea3f06",
         "signature": "qGroKve5llHHzwpetIKnsZTQxPx1gS2CtnNxlDwWKo1sYMxDExL5Ebc9tCTSxAWeygdM4pEpVolKC9d4jP/qDw=="
@@ -1566,7 +1565,7 @@
       {
         "path": "System.Threading.Timer.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Threading.Timer.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Threading.Timer.dll",
         "size": 15624,
         "sha256": "b7b92a05494a0af4782f08ee424a190f728eb363bcc7abc42dc00d04a5eaedb0",
         "signature": "VtMX7vYAomfIUL8BAnSrbiCd/jcu3zMTeSnFvgfkhTBtWPe/Ns1TEZ9zygmbtVDEdJf0UaN83WeSoJPwAefwAA=="
@@ -1574,7 +1573,7 @@
       {
         "path": "System.Threading.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Threading.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Threading.dll",
         "size": 84280,
         "sha256": "82c123cb14b69307bc6437e6cdb2b7d0af7df46fe843533837ba931976188c7c",
         "signature": "iuOfhWxm0kvSrnhk1J03Igzh6W4gXyf5Q/TKG9JUnF\u002BIWD3RZ2oYH4fK033hUdGFa87emos3LNRccVvrLZmSCw=="
@@ -1582,7 +1581,7 @@
       {
         "path": "System.Transactions.Local.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Transactions.Local.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Transactions.Local.dll",
         "size": 661768,
         "sha256": "26a6ab8c938ac3dceeb22c55fe755a91049f4ede6b53cefe21d0685ef84b116f",
         "signature": "FBKUTqhOOQ5yCN9SIG4/mY1cJQB1tQwLvm58sb1/iyjTX7PUibiaNpRVmVPXTwLgVG4EbLRh1uqQjQXpZphVDQ=="
@@ -1590,7 +1589,7 @@
       {
         "path": "System.Transactions.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Transactions.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Transactions.dll",
         "size": 16648,
         "sha256": "8b966c9b9ea3b2159c32be9c4e232e33fff8cb5ebe46429d9665648917dc7bb1",
         "signature": "vGtjxY/zdezEhBgtd2sSYAF19QsevBPY334RHcWjJDiZrgvSpSRc0511F4j2jCnGufA433MYm50tFrUAets3AA=="
@@ -1598,7 +1597,7 @@
       {
         "path": "System.ValueTuple.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.ValueTuple.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.ValueTuple.dll",
         "size": 15672,
         "sha256": "291127e83e5b27ed5c4e182773a6f611b5c17049fa79c9cc9a8cbd05f17718a5",
         "signature": "3r3k\u002BYiEXteRNV/DKDYBjIOaU8SsEx9T4c5LT9Nnvs\u002BWP\u002BODoFceEI\u002BLgoftSjI9E3tNHIeDis3IlaDebQOXAQ=="
@@ -1606,7 +1605,7 @@
       {
         "path": "System.Web.HttpUtility.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Web.HttpUtility.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Web.HttpUtility.dll",
         "size": 59664,
         "sha256": "25897019ca8ce9bbecb4a3e4126db89d7dedd6ab41331e1246d1ee67a9fd3e9a",
         "signature": "WdDncfnQyXa99XrafIoNXNuwuJ\u002B1SMvF9X14VEZp74BqII51h64jd36bN2SzM/iYn/\u002Bk44JGSnblGLCjXkRGBQ=="
@@ -1614,7 +1613,7 @@
       {
         "path": "System.Web.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Web.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Web.dll",
         "size": 15624,
         "sha256": "f5a31742f45382ded8620b7bed2b87ea250b94c9a6dc0e2913527cdbcc1355a9",
         "signature": "owD6ckFcyR2RaexUzbcrDYJ6J/aV94UKl1lbnP9S9nx2wW4l1ibipPGedd\u002B0eb5cMTZWEq08WOue8Z1Ea8eMAA=="
@@ -1622,7 +1621,7 @@
       {
         "path": "System.Windows.Controls.Ribbon.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Windows.Controls.Ribbon.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Windows.Controls.Ribbon.dll",
         "size": 1452344,
         "sha256": "d1191fd0a94c71c69577dceeb1752c846e25d34ca093fd10627c5da0731eb9d0",
         "signature": "hP98zoHqaRY\u002BcVJPc6ocTprNBilA9TbUA90z5QNS0xQZFVhCLXtBQ2wJ678T8D6rqGCO7AEPCzntwqr/ZnVBAw=="
@@ -1630,7 +1629,7 @@
       {
         "path": "System.Windows.Extensions.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Windows.Extensions.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Windows.Extensions.dll",
         "size": 117000,
         "sha256": "1901489169d9a217e287e5092f6b5ee440da9e2bd4f09231a2adb302536d6811",
         "signature": "dTlzFt\u002B3qhf8YuMMgox1V59c4C\u002BL3v6OLQhiZWA\u002BLrlnaZDQWLgsYGmrzUsx6F3YtduMsDsFkLmzOcJvYNafDg=="
@@ -1638,7 +1637,7 @@
       {
         "path": "System.Windows.Forms.Design.Editors.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Windows.Forms.Design.Editors.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Windows.Forms.Design.Editors.dll",
         "size": 16648,
         "sha256": "52d726ca8c665acf8866b41db5d5b5417d3aff8edd79b0ec1dc48ca72795abaa",
         "signature": "LMUAQvQcU6BFEb1jn4\u002BGBmSoXOZhX1lg44o84pYj0QZxSRVS6gq57HYzxeJN3HFqOVstPM1/Ldm6INwZIWuzCQ=="
@@ -1646,7 +1645,7 @@
       {
         "path": "System.Windows.Forms.Design.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Windows.Forms.Design.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Windows.Forms.Design.dll",
         "size": 5564728,
         "sha256": "5e80877d72ba1f95f69e2d0dfd6c9e95d7acb971ce3b2d11c074b1bd62b6c22a",
         "signature": "pUvFVXUTNvt0bKLHETrbriLfTl6XH8MTnVW/IEu78xSiLEH\u002BU7TH6cFg4aPPy2Zxpc3Y8qDLxJIPzZ3YexQWAQ=="
@@ -1654,7 +1653,7 @@
       {
         "path": "System.Windows.Forms.Primitives.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Windows.Forms.Primitives.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Windows.Forms.Primitives.dll",
         "size": 3012880,
         "sha256": "52d3afc60d1102b7516d1cfaa1fd5a9ccde7f7f51bbd2863edf9be3509826728",
         "signature": "VhoKW\u002BExVlbNK3qcnheY88Z3AQChswpbFiUC6Q/Qidti1DyHG/gFDKKqx0BH2unDu2UbquhrLowTVBSQXZNYBQ=="
@@ -1662,7 +1661,7 @@
       {
         "path": "System.Windows.Forms.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Windows.Forms.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Windows.Forms.dll",
         "size": 13564176,
         "sha256": "5af905d230fac56b36152d0ab4c3af2ed935b2c1158743127cd8140db40df0a7",
         "signature": "6JqRUz8CvDhGcdF9m9wmLQp7FT0a69h0/tux9zwN\u002BsLTLMb8Y\u002BIHtI98D/vbTW5z01t5kHeNmGm3SrawB1oeBg=="
@@ -1670,7 +1669,7 @@
       {
         "path": "System.Windows.Input.Manipulations.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Windows.Input.Manipulations.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Windows.Input.Manipulations.dll",
         "size": 137480,
         "sha256": "763ab828497b47922c78f8d88055ed529b21e01f241392470b660f66c3a8a03b",
         "signature": "7l7N64bPv3geD1HoDncZY0qSS2xlim6xMkirg7eN5A0jqXNt6GXhvg6\u002BXDp2ua3kW2kRG2bm3rGpa2l2g6fBAg=="
@@ -1678,7 +1677,7 @@
       {
         "path": "System.Windows.Presentation.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Windows.Presentation.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Windows.Presentation.dll",
         "size": 30984,
         "sha256": "c10760cd8e9de2716252a0fe4ddf6338dfba5c9d93904a64225fc17e1d339312",
         "signature": "gLl/Cb32yjkvSdQD6r68CWibLVdfOTLjOFwls2JCrGqiJAYtdM018VNjgD1UjIlEOnFgBgHVVgOhvhTtaBc0Dg=="
@@ -1686,7 +1685,7 @@
       {
         "path": "System.Windows.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Windows.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Windows.dll",
         "size": 16136,
         "sha256": "be405e45bebeb5d4eb088579bec5c2d0ad7a2326239fb43c3a4c97e9bec9e54a",
         "signature": "oDS9v3u9tNMcm3YmjLqcocw02rzcJifUrLSpXDpkKVM6wBbHROzDrMjx8C/Wo9HHsEOye1A2KdqdGJnDmwxOAg=="
@@ -1694,7 +1693,7 @@
       {
         "path": "System.Xaml.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Xaml.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Xaml.dll",
         "size": 1423624,
         "sha256": "c34276591747aab1224d10b0bc4d4437427cfdd9a825e1054f2c4ce50aea293b",
         "signature": "ES9wTNb3W2mPU2xLsYxvcpZagqJvAc0hHpntMXBAXmtoa0yolmMe3Wndg9E7013zwiQx/K\u002BoXkyetACF8GNEAQ=="
@@ -1702,7 +1701,7 @@
       {
         "path": "System.Xml.Linq.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Xml.Linq.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Xml.Linq.dll",
         "size": 16184,
         "sha256": "db7e5701ddaa2889ee49e54a332fcf28a1fb0145ae80d01db90cf2f6fd5d0cd8",
         "signature": "O4QyB2Y9QM3Z0RNzYgzkpUIIMdYpSLz3Z2UOknCfgfGp\u002BepsoojlO\u002BueTQAacK00a2/uNzurm54Qk\u002B31cU\u002B7DQ=="
@@ -1710,7 +1709,7 @@
       {
         "path": "System.Xml.ReaderWriter.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Xml.ReaderWriter.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Xml.ReaderWriter.dll",
         "size": 22280,
         "sha256": "86ab224e83736b171dfc5620473a53fe6ef14081eeec011930a140197f70e921",
         "signature": "HfilCEK1M4oxUiEKcfEhS6uMEJ6klv8ye6tUXm0AYh2GhM3urM/w57UbaY\u002Bcp2De4GG3eBM0jsjHxOUpmptzAw=="
@@ -1718,7 +1717,7 @@
       {
         "path": "System.Xml.Serialization.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Xml.Serialization.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Xml.Serialization.dll",
         "size": 16648,
         "sha256": "a65c489fa3b39eec4b96d3b8187c49a11716b36c13f6c67bea18a9edd79843b5",
         "signature": "SDB0YIp6RCrDxuJHvAvCor3i2QGRM6Gb1ZJpuUE9rkUOFEboeOuJlPzp5iXnYsaImrHm/myRe433HAsIzmEpDQ=="
@@ -1726,7 +1725,7 @@
       {
         "path": "System.Xml.XDocument.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Xml.XDocument.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Xml.XDocument.dll",
         "size": 16136,
         "sha256": "76de8064bdeaa7bd742f3a4efbbd088f50a812e74e77f0d482a8a9d91415a2dc",
         "signature": "/VyP/5l3TAbp2hDzws/tUx2x1NhXJkdYlRaGu12Y7sDl/rls/hYmgw8W0KzZF\u002B6B\u002BtUSnRUtJX1Jc28LvsGLBQ=="
@@ -1734,7 +1733,7 @@
       {
         "path": "System.Xml.XPath.XDocument.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Xml.XPath.XDocument.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Xml.XPath.XDocument.dll",
         "size": 30992,
         "sha256": "db52a93589915b15df970faaff64b32e574b2a1780c953893e56325d5b9ff787",
         "signature": "DaMpQ1l3G1\u002BkfsGCKwiimOJr0m5JVJjRxzsWB3TauYjzD6Cd9IcoiCFHDhpQewrbQCX2SK9nsmUVZbWvFTIEAw=="
@@ -1742,7 +1741,7 @@
       {
         "path": "System.Xml.XPath.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Xml.XPath.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Xml.XPath.dll",
         "size": 16136,
         "sha256": "85611016bde06fb9d0f2113247822b085711a3c3d9197f64f378e6272ee93f07",
         "signature": "ytYwW5l5Gqj4pDjolGDIOHc04iOJVqAZFgN34PthmgPnwf\u002Bq2maA5h6LiC43g6P8JNPMfEYdn1gaoEMoYGoIDw=="
@@ -1750,7 +1749,7 @@
       {
         "path": "System.Xml.XmlDocument.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Xml.XmlDocument.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Xml.XmlDocument.dll",
         "size": 16136,
         "sha256": "16e276750b32b8b8f20b836d54e68aa54b47cc43b5a3969392120d51c598fe8b",
         "signature": "NQkyfgLwzD1uZwt8OZ1XvjiMeAcM\u002Bj961e1ioVjUHtBi7OKw\u002Bf7qrFk6ZA4rClsB5lbpI8gXXhcNVf1dKB\u002BjBw=="
@@ -1758,7 +1757,7 @@
       {
         "path": "System.Xml.XmlSerializer.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Xml.XmlSerializer.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Xml.XmlSerializer.dll",
         "size": 18192,
         "sha256": "dbdeed1630cdfa8b0840a76deef60d1575ff5388ce77fd32c0b0a3a98805d200",
         "signature": "mkk1PrGZG2NQNDre30MfRFHd\u002BXMXQxr5Gv61D\u002B8c5PDxPLS3dq3wIpwjt9iJQVVZpLe8bv0dYp6d\u002B7rRaipFAg=="
@@ -1766,7 +1765,7 @@
       {
         "path": "System.Xml.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.Xml.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.Xml.dll",
         "size": 23816,
         "sha256": "39641465b56d44277b02aa5ae0ef17c03ee2cb4964d0d4d3fcd5a2cc051da42d",
         "signature": "i5vwdxQjDutN7hbX7nsF5mVWSK5SV3sw34/jvDbIhDtO4MH8uCLEyPqKc7/G6isYb8cmlUHw/QAAOmpkZWYrBw=="
@@ -1774,7 +1773,7 @@
       {
         "path": "System.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__System.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__System.dll",
         "size": 50440,
         "sha256": "6fcd9c995ac09e3eb12f1bdf56f240f22ee3c006b55d37fada73edd27aad813c",
         "signature": "3UaXe07BHMS1c\u002BdSBKjYrrBzwhkE4Z/zcGP\u002Bexek89EE8LcTMaK6N24yWZJPk8QtdpZlK2r6FOhi7t2F1IjiAw=="
@@ -1782,7 +1781,7 @@
       {
         "path": "UIAutomationClient.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__UIAutomationClient.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__UIAutomationClient.dll",
         "size": 416048,
         "sha256": "c33d2550e263bb9cfd2b8aa83cadcc850a463e0054127d5193e9a900a1dabd32",
         "signature": "nmZOo37FDoovwtfldHET16uCWlgKZRdibc0o9EN1JwluCcHi35W7a9s\u002BkNhUK/yLI60sDLJGfjn3qm25EnyQBg=="
@@ -1790,7 +1789,7 @@
       {
         "path": "UIAutomationClientSideProviders.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__UIAutomationClientSideProviders.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__UIAutomationClientSideProviders.dll",
         "size": 870704,
         "sha256": "d935ed97641935ada5f58272cc9858b19c5414d66bc0b24b73550ca8afd878b4",
         "signature": "SWaF9S3VTnS9QWJdKNDVmpfV7uplHE9nNDDJECKy44CL8JoB1tCf2d58ndf2vnLX4eDDxz1AxT3S1t62fvTkDA=="
@@ -1798,7 +1797,7 @@
       {
         "path": "UIAutomationProvider.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__UIAutomationProvider.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__UIAutomationProvider.dll",
         "size": 59656,
         "sha256": "84d7f974a0388980899975e4203978453d67e1d863fac2e77217066b5c3fb651",
         "signature": "pQuifwRnIzz3YFTqOwck2y5QdlvncuQUMAxL2XgCaU4O0R0NKR9X8e6XuoMesY\u002B/TNanxIjGcRr/YYPAOsTHCg=="
@@ -1806,7 +1805,7 @@
       {
         "path": "UIAutomationTypes.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__UIAutomationTypes.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__UIAutomationTypes.dll",
         "size": 313608,
         "sha256": "d2c9efaa1f3fecd6f8d9e0061369e3387594338990212d392199c1e3fa86bcdd",
         "signature": "jK2DtMe6uhX8sAz9gnam2ZBk0jLpoU9MQBsua/EyAA8fkATHByh9q2ngcAx87QS2nWAeOMNPnLxIO67SmOxfDw=="
@@ -1814,39 +1813,39 @@
       {
         "path": "Vektor.Core.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Vektor.Core.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__Vektor.Core.dll",
         "size": 324096,
-        "sha256": "801bdc3f98595617e1ddbb6f5e25aeb4977c16469085d27595888e9f2bd7d954",
-        "signature": "i3o8VAFAOjlZbjkahhMeztQT9epb7S1EigFIrvtpOjiEk3wieunWPkx8iwHel6L9FiPmxfITdrl/xabjHEt/Aw=="
+        "sha256": "4b6ad1c97a63990984a514f5f760b9f3dadde779d60bf779cb09e59710ff0e43",
+        "signature": "d0HQgky2ePY36iqr7qP2AEtM/SlYsOVJYbKk95TFQnB0Jjc2\u002BJq9SzcqIoALTzBzIMBkrkGH8d59whD50ogjDg=="
       },
       {
         "path": "Vektor.deps.json",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Vektor.deps.json",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__Vektor.deps.json",
         "size": 37799,
-        "sha256": "1edc0ac709cd7aceb05d4733c57dab45da9f2adf2e9213d9e13b2aaa30bb1545",
-        "signature": "ypHb21e4Pt2Y3xs/YMWCS5vFMm2AbtaowRTLKoIoIen0Sh1m4PkqmjSDN/1AWp8Fpiul8CmNBi9DFsuzo7TqAQ=="
+        "sha256": "bfe08f19cd67352e74ba12e651ffbc02727c643437c89ce4017bc9235c1210c1",
+        "signature": "cWIiDijE/hctCpHn6UUX0Q0Lh/Cn5d5\u002BGHaH9chFQvAxDkejMJOLIt09sPBrSbUMnNpC/CtriMnoAkEcMQFqAg=="
       },
       {
         "path": "Vektor.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Vektor.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__Vektor.dll",
         "size": 103936,
-        "sha256": "25719e06be6c3bb7b5cacae244d1fb97a11796f896e5327a76e2a38c047d0f20",
-        "signature": "2rT72\u002BzmPhN7nsruwSnSLD0gPvDbzKKEpma5svmolFdqq0bL45X4hhxdKCQ2bPm69gtha4agVB\u002BEphMCXZycCg=="
+        "sha256": "ba4e2d73fed24d0ea22755752b54819e60b06ee8ead54866bd6ed49c2a10535e",
+        "signature": "Zw\u002BP66x0u4/\u002BMHFxna\u002BEQKq7ltJ1jBh1QDo8APr6E0xnB84CJ6BJDY4y2PYxFKkCrn7fNKIGATLR3eGIqrXLDQ=="
       },
       {
         "path": "Vektor.exe",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Vektor.exe",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__Vektor.exe",
         "size": 166912,
-        "sha256": "da8418b078461f8a117e366637f1d5edcd555a49f62a9612fd1b8dea421aa5e9",
-        "signature": "xXlG\u002BWz4UA9Ei5v44syUXoMfhgIYq8M9V24Zkf9C0ycc0fqys63wS/wjNGNSYWpvOtQuvcPwKzM4a80DD\u002BkWAQ=="
+        "sha256": "dd6ce7443185bab9566479f23ab252b0c64aea022d2264e680643b380e3bcfdc",
+        "signature": "oRrRALK2MkV8i\u002BI6DAdvZfqhfp5neBflg4uZgLjTWZQI9dp/Bru6WZYZ7yiwAMREZ44bR1wCWB0GDB1U4XdDCQ=="
       },
       {
         "path": "Vektor.runtimeconfig.json",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Vektor.runtimeconfig.json",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__Vektor.runtimeconfig.json",
         "size": 468,
         "sha256": "700100591d7184edf18ddaa3c817829b45e98a9bce5a21df9b82b3ffeb688483",
         "signature": "jV49/s\u002BBx8yGCe2vdMrS5IByVUFqdhijLM2DUVSMsKwvMbAqf3tC8WbMSq2q5N2T3OyGbirDjQiSSfxLKmcbDA=="
@@ -1854,7 +1853,7 @@
       {
         "path": "WebView2Loader.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__WebView2Loader.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__WebView2Loader.dll",
         "size": 195424,
         "sha256": "37996d81f0f3a13e93549f74f722fce25d70b00e93e4a470c34b75d7231bfd1d",
         "signature": "xBMvA8atgnYAV5KGC9dTDt41/QOjnEg5iSi0M\u002B4\u002BChcRpyRY2tWuZPieHo48KIz\u002BOsuW9Mo8CG5c0gRJpWXjCw=="
@@ -1862,7 +1861,7 @@
       {
         "path": "WindowsBase.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__WindowsBase.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__WindowsBase.dll",
         "size": 2255152,
         "sha256": "2d66bbb052242133f8eb69324962bdee925b4b755a58859c9a3cb385d5bb2ddc",
         "signature": "L\u002Bv4qgdkyrdudjegxm7WtkO3QR/SPajLG7XrHzgO5\u002BCCHGJgrfS4IlAZu/ql\u002B1f6BmLiODb1Sc85b\u002B6gRLMaAQ=="
@@ -1870,7 +1869,7 @@
       {
         "path": "WindowsFormsIntegration.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__WindowsFormsIntegration.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__WindowsFormsIntegration.dll",
         "size": 211208,
         "sha256": "a88faf94e5baf23ce302d9fe997ecc5514e22b55e2f2643306b143c56cd3e1d1",
         "signature": "brAIBXdr1WFXwYs\u002BQNcEirPi3i9eks\u002BKmyCzKZHjrWJz4ZUlyR5bGqv70in7g9Dh68c0Tou/LiOan\u002Bfxl4NWCQ=="
@@ -1878,7 +1877,7 @@
       {
         "path": "clretwrc.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__clretwrc.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__clretwrc.dll",
         "size": 311048,
         "sha256": "c3205bf09a191e44d1213d766cbf00970d585ad3fdc406cd6ae2063ac77bf9fa",
         "signature": "czKBdPfrE6tuRDNF8ugktls/h1esJai\u002BIQMCI0/wqsd6h5Zy525RcBlXcTbAmwMQwkkYdYOG\u002BMdpc9faryRCDg=="
@@ -1886,7 +1885,7 @@
       {
         "path": "clrgc.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__clrgc.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__clrgc.dll",
         "size": 668432,
         "sha256": "9a89b2312ccba49528ebf4f60c9de8610a5b16afb66af9eed6335a465b5fc57b",
         "signature": "t4WdeB7UEAJo3WUI2p2h8o/gm\u002BvbUuZbBc3\u002BMdyy5LFQ9UXULmMmWl3Nv1SQaIoUiU4aGhqAawWyvjDl9LfMAw=="
@@ -1894,7 +1893,7 @@
       {
         "path": "clrjit.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__clrjit.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__clrjit.dll",
         "size": 1778440,
         "sha256": "0d93933ede5f919bcfe353ab01873ac2247ed37e15fc56098216f228394771f3",
         "signature": "SfVZGKaR92qZhIcCePWnAs9eXFSw0nIrbC6BSX27gLT\u002BL2GUbH9CFbvKegSk6t3KrC6Tao\u002B5DTgUSeHlJo\u002BEAQ=="
@@ -1902,7 +1901,7 @@
       {
         "path": "core/amneziawg.exe",
         "category": "core",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__core_amneziawg.exe",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__core_amneziawg.exe",
         "size": 9214392,
         "sha256": "ba446f6e1a4093e43a65d6ff45f4b8c7b6485dc419327eedaa1a218549740e3a",
         "signature": "I5DdPiRRqRFpwFibsCsm1p6Pp3DSkvEjwFqZi0aZO8SRsARTXCpdYJCruxk\u002BBTrM\u002BCtjCKA7og5Fi5ni3FDZBA=="
@@ -1910,7 +1909,7 @@
       {
         "path": "core/awg.exe",
         "category": "core",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__core_awg.exe",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__core_awg.exe",
         "size": 157624,
         "sha256": "272badace73caeb26dc42656f318b3eb7f10028c2f76faad1f52d6fe1e0ced12",
         "signature": "kNppx02mr\u002B4017d5Cti04LGVe6DeNfuEWpe0\u002Bj5jNKQe0ojC2mOvOOhlAXvJF5mnWAIkLxvYpZ6F4SiO7fvhBw=="
@@ -1918,7 +1917,7 @@
       {
         "path": "core/geoip.dat",
         "category": "core",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__core_geoip.dat",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__core_geoip.dat",
         "size": 2950563,
         "sha256": "283119b5c7679d3cc9a750e1b6da693ecfd42e5d5036b57f0c2d0505f76e36f4",
         "signature": "XAf2rUBrCch2qowdQLZpqOs\u002B7xAgp7SetAO6fzovjE8EMIa6X2hdnaF9smGmKZSCiuv0\u002B8FpZmeD28b7JQcnAg=="
@@ -1926,7 +1925,7 @@
       {
         "path": "core/geosite.dat",
         "category": "core",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__core_geosite.dat",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__core_geosite.dat",
         "size": 7760982,
         "sha256": "daaae9760ab5e687845817967257a6e9883d42ac9c09f4b774a32bd5cb39b4d7",
         "signature": "HDeFvVUM/eV/C6hUsoOP5mEsq1xysG2h/vntHjeLL7UbQW\u002By9RHDRDQNhcPUU27XFOC6jHWr9DR4aGER7IXpDA=="
@@ -1934,7 +1933,7 @@
       {
         "path": "core/wintun.dll",
         "category": "core",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__core_wintun.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__core_wintun.dll",
         "size": 427552,
         "sha256": "e5da8447dc2c320edc0fc52fa01885c103de8c118481f683643cacc3220dafce",
         "signature": "i60YdNwzul1skXIkQCJ/v1GaISvxplH8IJUFAqYrmVVWccWrQkhIyHP\u002BwnmTSTo3ue2m9cUVilWrLUBDzgM1BQ=="
@@ -1942,7 +1941,7 @@
       {
         "path": "core/xray.exe",
         "category": "core",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__core_xray.exe",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__core_xray.exe",
         "size": 34864640,
         "sha256": "1ca7a2cf61ba2c5d20b21a80d405b57933939751081cb289f07bd8ddf7cc3185",
         "signature": "f0oAeZmQxqzijZBeZ2rHKkM2cEzjK6tMd8xDBmVDeOZXN8zrMKvsWp2cllcGtMTCv\u002BQBtliMLQd5sWkVNfqtBA=="
@@ -1950,7 +1949,7 @@
       {
         "path": "coreclr.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__coreclr.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__coreclr.dll",
         "size": 4995344,
         "sha256": "d9fe4b48656df2a73a1a761c5e6a8d564a6171249f9ac9e5afec79f4f76bf987",
         "signature": "JMEHBW7qRID8KHa1bJCySPYgVo/MxQvJeKJhnT9nEYMJpNyFbTYwQiSsir\u002Bdh3cl0kVLAeVOZC0GidSf4MleDg=="
@@ -1958,7 +1957,7 @@
       {
         "path": "createdump.exe",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__createdump.exe",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__createdump.exe",
         "size": 72040,
         "sha256": "a83f25eb6d18178a9c7bb6461acba6e6e1bd30a4c359276788a36c1fcd9746bd",
         "signature": "VfGQwIA7mIoQbKBIzEimOOgiaVSeOrqZn/u6K2eZ6XymWhzOSLgPCFVIp7sH4oUpfzsNWQP42m1mMZF2jyAUDw=="
@@ -1966,7 +1965,7 @@
       {
         "path": "hostfxr.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__hostfxr.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__hostfxr.dll",
         "size": 366856,
         "sha256": "73bfba03fd339413d083dd5f04be7e8d122abc00340be81ed4c40a601a6e00d9",
         "signature": "C5wwzm4z5NjR6ObhVNcPdK4iRAW8RKoao3EfMZWRaNqZOEaD\u002BsCemeuqdOmI4JM3jK2M/Bq9\u002BaVOGAdLYnp9Dg=="
@@ -1974,7 +1973,7 @@
       {
         "path": "hostpolicy.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__hostpolicy.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__hostpolicy.dll",
         "size": 407344,
         "sha256": "0eebe37a299bed18215511fdabcc5bcec364a30f33fd12dca0850634775f23c1",
         "signature": "NCvIGj9qTeYl6O5ZSAr0iC0buiQH\u002BzbO\u002BQZ6yLQS\u002BjKSKfikrqiTIXZ5TtVrBJsfM0MDy6ysh7R7f2APU4asDw=="
@@ -1982,7 +1981,7 @@
       {
         "path": "mscordaccore.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__mscordaccore.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__mscordaccore.dll",
         "size": 1346440,
         "sha256": "b6927add9ff381597c378bb06d8f4c69c8ecddb826a08b8fa51ac519f61991b9",
         "signature": "GWoto6cbiqA8A4mpFR4IL4OdsE7c5l0FQTBzJUeJ8i5SsWH6ijsznKlwBQpW0iyaw184H7zQVkNlPqJdlBfVDw=="
@@ -1990,7 +1989,7 @@
       {
         "path": "mscordaccore_amd64_amd64_8.0.2325.60607.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__mscordaccore_amd64_amd64_8.0.2325.60607.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__mscordaccore_amd64_amd64_8.0.2325.60607.dll",
         "size": 1346440,
         "sha256": "b6927add9ff381597c378bb06d8f4c69c8ecddb826a08b8fa51ac519f61991b9",
         "signature": "GWoto6cbiqA8A4mpFR4IL4OdsE7c5l0FQTBzJUeJ8i5SsWH6ijsznKlwBQpW0iyaw184H7zQVkNlPqJdlBfVDw=="
@@ -1998,7 +1997,7 @@
       {
         "path": "mscordbi.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__mscordbi.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__mscordbi.dll",
         "size": 1234264,
         "sha256": "38d0d2652506173c5ca8f98cba043051b7893b6e9f4e5fea6c7fd43f14979f74",
         "signature": "nSTn0sC78e8i5oeo1jWfOtRsVdxFlN3h8JdV2yQRKdf0JOjSuZ2UPm7s2eoipUd6bW8V3FxlbprOsLJX0Q\u002BnCw=="
@@ -2006,7 +2005,7 @@
       {
         "path": "mscorlib.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__mscorlib.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__mscorlib.dll",
         "size": 59664,
         "sha256": "ee830fa1d8ffe5b142479bdc84300e7799287307c0813d9881c510079e14c87b",
         "signature": "FMn0dANRO2Mzcm7bvcbHl9ap0tXeyqXs7Q1XRfwmYXh9x5FJ3p6JkRJqSQoW55YBp0Vg9OXcSJnwqehzJ96dAw=="
@@ -2014,7 +2013,7 @@
       {
         "path": "mscorrc.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__mscorrc.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__mscorrc.dll",
         "size": 136968,
         "sha256": "5abd99bd6bb6cac5944d8a1a553714be0a2f9bc88a559d0a1f773c28ed969a85",
         "signature": "WpLJqHkCERMoRjsxPu9LhjD459elCOau82DHZsVlLiQfXM5Hro4WxxWhyMyuNjq2MBUQJPfqpANoJ5oku7lsDw=="
@@ -2022,7 +2021,7 @@
       {
         "path": "msquic.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__msquic.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__msquic.dll",
         "size": 529480,
         "sha256": "b2b7fd2dc05b0009acd3f0de7ba443c660c87b1308774a5811fdb8873a76de78",
         "signature": "jILnPixOj9PTrQOpFCsCyYC13nkxuJ\u002BOmVm7WREk8mlACUHnEsxxuN0eb9khdgZpijIZk249AUtzRaS6cjffCw=="
@@ -2030,7 +2029,7 @@
       {
         "path": "netstandard.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__netstandard.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__netstandard.dll",
         "size": 101136,
         "sha256": "77860a211f6948a9f558705b70321b55c5534804c165ecf9719de45c02a0a9be",
         "signature": "FyUYkTJxRfZ6kavWnloM\u002BtdOHhrSs8dA9lyRRmOqTzOiysLkTH6YuR\u002BsnmpLnu6YXrADgunmB9Un/2dPyOiGCg=="
@@ -2038,7 +2037,7 @@
       {
         "path": "ru/Microsoft.VisualBasic.Forms.resources.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__ru_Microsoft.VisualBasic.Forms.resources.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__ru_Microsoft.VisualBasic.Forms.resources.dll",
         "size": 26888,
         "sha256": "29061581c38961f57be1ef5113170e6df22168fe0a2ae1e9386247c8066d5fc1",
         "signature": "U/OKwtngYCkMJnst2GsYJTKVLK2NXq7VyPZcjPiBtvj/px5TaoxElGNhHtmXqkdD1Wa/znGyLEGGLAa\u002BnflDBA=="
@@ -2046,7 +2045,7 @@
       {
         "path": "ru/PresentationCore.resources.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__ru_PresentationCore.resources.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__ru_PresentationCore.resources.dll",
         "size": 138544,
         "sha256": "3dae69c81a1f76bfdb7470613ea1d75247125f90a81c3b698172238fcbe0b72a",
         "signature": "1BScuDEDXnjmuC33YwDs0eLrNmOppOHTlIEQBsw3vYyfwA3lQM0yKtYf/5Ltv1YVXjEsKL\u002Bms9K\u002BIJvnuw\u002BwCQ=="
@@ -2054,7 +2053,7 @@
       {
         "path": "ru/PresentationFramework.resources.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__ru_PresentationFramework.resources.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__ru_PresentationFramework.resources.dll",
         "size": 257840,
         "sha256": "a777f5150bd2e20e77d486fadd22270129f21a239fd07faf5cc00756a547c13b",
         "signature": "KNTY1Q6rhMz5MwC1dbQSIYs8gSE0TAeDtPm5NgDgPvKDqDtx5XJ/ETZOvEwryV5U7f1fHWJZLxQUG\u002Bk6nbgHDQ=="
@@ -2062,7 +2061,7 @@
       {
         "path": "ru/PresentationUI.resources.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__ru_PresentationUI.resources.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__ru_PresentationUI.resources.dll",
         "size": 54536,
         "sha256": "91d17d521b761eacd08fe325b934534ae42510554c8ac362acea652c3706ce2a",
         "signature": "9iM5GAfoC\u002BMYGCyCMgGo5I308XsLBak5lv1hrS8XqaTWu8dFxsN9oV9w9l349D6A8Hrjuf/VseP3b11j\u002BF9LDw=="
@@ -2070,7 +2069,7 @@
       {
         "path": "ru/ReachFramework.resources.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__ru_ReachFramework.resources.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__ru_ReachFramework.resources.dll",
         "size": 44336,
         "sha256": "7a9fcf1b726f0dad20b89689ca8f2b49ee2a6810ef4ce4c7e919c5ffd404de11",
         "signature": "eBfE4FXDs2v2nTdEKvnPrV\u002BJmaxb6Nof1OL9uzGpCr6itDYRN71oXtGwwMEafb645PpHw3/XT4qkAggydnFdBw=="
@@ -2078,7 +2077,7 @@
       {
         "path": "ru/System.Windows.Controls.Ribbon.resources.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__ru_System.Windows.Controls.Ribbon.resources.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__ru_System.Windows.Controls.Ribbon.resources.dll",
         "size": 19760,
         "sha256": "9af6c87b2c5176b595e2951a5c1306cdc2aa773cd820e8a09f236d4b26401563",
         "signature": "wbeR\u002BOxzBgDnCEhH1Me1MYYXC83332vP1mHiIhX9YH9nCE/LyzalHdbc\u002BOo1YQgJ6ocvn6FmtyDWOOo2Z2rkDw=="
@@ -2086,7 +2085,7 @@
       {
         "path": "ru/System.Windows.Forms.Design.resources.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__ru_System.Windows.Forms.Design.resources.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__ru_System.Windows.Forms.Design.resources.dll",
         "size": 163128,
         "sha256": "5c8e843d50632fa2e93e1efdce3f6ad48b4659571dc2f23393ea9ea31539ab34",
         "signature": "fuUfl8rO06giHOx4xLkGIJRWMKx7r1a4cjnpN5m9wFAza5kx/2DQz4AuXWZdqyWeWKqWSslcwht0trp7HGOiCA=="
@@ -2094,7 +2093,7 @@
       {
         "path": "ru/System.Windows.Forms.Primitives.resources.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__ru_System.Windows.Forms.Primitives.resources.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__ru_System.Windows.Forms.Primitives.resources.dll",
         "size": 16648,
         "sha256": "297f2563a77adcaccd7075c88dd10f1815dc97a72e90061dba21fbcd5dc919fc",
         "signature": "oTLG\u002B7JZ4rzOlFsKv7v9beQLYcIVFf2dp80HWIwpXokwqeqogWpyO18VR7Ih2zdnGhpb\u002Bzb82j/FqYojDctOCA=="
@@ -2102,7 +2101,7 @@
       {
         "path": "ru/System.Windows.Forms.resources.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__ru_System.Windows.Forms.resources.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__ru_System.Windows.Forms.resources.dll",
         "size": 476976,
         "sha256": "6956018cdb19e126ce54da3f3f359e68a50829517690a14c98abe81f93ecd281",
         "signature": "UBsY4kBzPn2SdZMe0md4M0rc6k3cBwEw\u002B0iRHpvaeiWW58x79XlkfzA3nqrWm0a7iNQMG5tXNFLsmWsQ0JjxCw=="
@@ -2110,7 +2109,7 @@
       {
         "path": "ru/System.Windows.Input.Manipulations.resources.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__ru_System.Windows.Input.Manipulations.resources.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__ru_System.Windows.Input.Manipulations.resources.dll",
         "size": 17160,
         "sha256": "5fcbd9003f0d89413345bc3b04c4a1f6cfb52c3a69ba06908096e84a3568d6b4",
         "signature": "RjQTlNEkrfLy2\u002B3toAWnGHNHpFaOSX8fAYtxRmrNs2cnroao4D6\u002BUZR4NcSnRpz\u002BI0ccNRS93pEKjYxepyUQCQ=="
@@ -2118,7 +2117,7 @@
       {
         "path": "ru/System.Xaml.resources.dll",
         "category": "runtime",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__ru_System.Xaml.resources.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__ru_System.Xaml.resources.dll",
         "size": 84752,
         "sha256": "ecdb0bed1c1e4f191313572f997f15ab6e16c0f6ba5ad08f9547cd054ff38834",
         "signature": "\u002BbAf3DV3pv5cnQE4m7LNaeV\u002Bg5LDQlgqlpZ\u002BkvFlhucPgx\u002B97HI81jcmWZqceCuvOCW4q6U2jhqN9YJ5Cvc9Bg=="
@@ -2126,7 +2125,7 @@
       {
         "path": "ru/UIAutomationClient.resources.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__ru_UIAutomationClient.resources.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__ru_UIAutomationClient.resources.dll",
         "size": 21816,
         "sha256": "0c1dacf19c012cf353f1f33cea29332e4b1b351c32489d2a4ddc5cd9b6e59a11",
         "signature": "pd14Z3CZGAeP1zj/XEqI12KsGUBFJxRQDZKUSsGgqJR8e1xs8b8jJnqAdlklziqOAQpMjwBfeXXMxLklANgOBA=="
@@ -2134,7 +2133,7 @@
       {
         "path": "ru/UIAutomationClientSideProviders.resources.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__ru_UIAutomationClientSideProviders.resources.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__ru_UIAutomationClientSideProviders.resources.dll",
         "size": 22280,
         "sha256": "5d8ff9ee2f1685fcd14764fc80b5bdb881ad7abdb55fd15848ebc008c8038d33",
         "signature": "ljQNEMQRHBGAX2L56CO9XegHX\u002B/M3qB8LpunoWiej0pz2vHBwLwWEfMGvcfT\u002BC6irmmSpRkC3lJjupq32bs2Cg=="
@@ -2142,7 +2141,7 @@
       {
         "path": "ru/UIAutomationProvider.resources.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__ru_UIAutomationProvider.resources.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__ru_UIAutomationProvider.resources.dll",
         "size": 15624,
         "sha256": "efc54df9a7d900d4135fc6b86d9998d4a1ab65d2c9c6cdc3b71c8e9d0cec4a2c",
         "signature": "vXGo\u002BE8s8DHEhcXHNYekoPKI6lHVIul6WA8i1rg6bnqVuG3zNNJX//u/ih9LPB2yEuB4KSd4Ka1TQSt56pdnAQ=="
@@ -2150,7 +2149,7 @@
       {
         "path": "ru/UIAutomationTypes.resources.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__ru_UIAutomationTypes.resources.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__ru_UIAutomationTypes.resources.dll",
         "size": 19256,
         "sha256": "ccf56d65b3cb03e242192886e5adba874864b9774ac0a6621d9a083affcd5e85",
         "signature": "kA3FnnipRblnpN0GxAWy5oDRRBiRlkkTite7lhffBJ5S\u002BCyjGodcLhIAuQ54DQ4ICuq\u002Bbeao/qCXFHB\u002BVYh5BQ=="
@@ -2158,7 +2157,7 @@
       {
         "path": "ru/WindowsBase.resources.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__ru_WindowsBase.resources.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__ru_WindowsBase.resources.dll",
         "size": 111880,
         "sha256": "790fb45cc482de04d9fc8db2ae16893be0aae0c1787f7313f2e017853ba21ab1",
         "signature": "YsP3q0h9\u002BW0K\u002BsmGiWvOKI7IPSCf0oEYQQw5N81TpGrmP83gJyXpx6b1lIjuBbWsPujUr9\u002BJqj6yMvfcpYfYCw=="
@@ -2166,7 +2165,7 @@
       {
         "path": "ru/WindowsFormsIntegration.resources.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__ru_WindowsFormsIntegration.resources.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__ru_WindowsFormsIntegration.resources.dll",
         "size": 16648,
         "sha256": "d2e739e7d6495e10a2489b27483f5bc39a4c28b32bd25672b8dd4c04182b0c91",
         "signature": "Mzz3XNrDnW1rcGSL/MS68oSMaRAbYWR6PAXoqrxH70bv2nyuguPknMBg1zaaycGlkUvh0n5VZ0qy77iwwk72AA=="
@@ -2174,7 +2173,7 @@
       {
         "path": "runtimes/win-x64/native/WebView2Loader.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__runtimes_win-x64_native_WebView2Loader.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__runtimes_win-x64_native_WebView2Loader.dll",
         "size": 195424,
         "sha256": "37996d81f0f3a13e93549f74f722fce25d70b00e93e4a470c34b75d7231bfd1d",
         "signature": "xBMvA8atgnYAV5KGC9dTDt41/QOjnEg5iSi0M\u002B4\u002BChcRpyRY2tWuZPieHo48KIz\u002BOsuW9Mo8CG5c0gRJpWXjCw=="
@@ -2182,7 +2181,7 @@
       {
         "path": "vcruntime140_cor3.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__vcruntime140_cor3.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__vcruntime140_cor3.dll",
         "size": 124544,
         "sha256": "d5e4d9a3e835fa679450145d6a7d94e36573a509317111904d9b3712c30d9066",
         "signature": "LJcQ7/pg9fH5EK93LHQVmwQGWG\u002B0zLRJ6RAOAbJv62\u002Bf5lMmLF6ticlqOOIue3gqjq9s2l4KII//hakZ0MoNAA=="
@@ -2190,31 +2189,31 @@
       {
         "path": "wpfgfx_cor3.dll",
         "category": "app",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wpfgfx_cor3.dll",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wpfgfx_cor3.dll",
         "size": 1951496,
         "sha256": "4c5e43b075c361ca35f04b8b1ba5cd85b00b00671731e49db5c690c92d957113",
         "signature": "jp7RhsO/0BkWJhIVGXg7Wn81QFgOuLq7FAE8xmpHZOKaFGD4ypcrUVLkbZC3fDa4FI8Iz52ZJZA7I9WEXLRnCQ=="
       },
       {
-        "path": "wwwroot/assets/index-C858xlXB.js",
-        "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_index-C858xlXB.js",
-        "size": 500049,
-        "sha256": "ea87951ec58beb50ef728181513958c29311c2c6dd50d0f35d4f7cf09bcff5ce",
-        "signature": "5S5BS\u002BPBwk7YlgUi1u9xBT6Qc/eEJMD1PAIoBotDpf\u002BMP\u002BKG8Y9Mv7y/prlQCGGpKtzaVMiHCWrLXaJmLvzLDQ=="
-      },
-      {
         "path": "wwwroot/assets/index-Ccz7Klz2.css",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_index-Ccz7Klz2.css",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_index-Ccz7Klz2.css",
         "size": 61920,
         "sha256": "2bc47095e61df86e3038bacc9f7c654795698377f068b13cb1bf90b7507a50bc",
         "signature": "OcU9EoGn8y2TVnypwvC0rJS9sNg4vsZ8wSkWbRVsS2SkT8JCH3xEsEILY5K0SmILmWC\u002BnhJhX3W/SACSWbDqCQ=="
       },
       {
+        "path": "wwwroot/assets/index-p4mT6eeH.js",
+        "category": "ui",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_index-p4mT6eeH.js",
+        "size": 500049,
+        "sha256": "e897a139cd7488e1a10f4886fc774cd9988453057d66057108917b95c83382a1",
+        "signature": "XhAvMc1sFqTZXEc2yiEPR7pfSZxYBZ\u002BxOU/Qido2Noq5qs2gkfBQGhHsN\u002BrEObDl7nvBN4WpLq8IUCWYoRxJCQ=="
+      },
+      {
         "path": "wwwroot/assets/jetbrains-mono-cyrillic-400-normal-BEIGL1Tu.woff2",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-cyrillic-400-normal-BEIGL1Tu.woff2",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-cyrillic-400-normal-BEIGL1Tu.woff2",
         "size": 5328,
         "sha256": "522f5827308102a9c0ea7860b5a11306043610ecf03d150ba32056a06e8c56e2",
         "signature": "PJOq9L3oglifN/eG/3GyM0BTG8hhQCpXuwJFc3\u002BEmbRWisNpgpyfJbmNLT6WRjqxBZ3wwaCQK/DPwTTSi9vXBw=="
@@ -2222,7 +2221,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-cyrillic-400-normal-ugxPyKxw.woff",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-cyrillic-400-normal-ugxPyKxw.woff",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-cyrillic-400-normal-ugxPyKxw.woff",
         "size": 6976,
         "sha256": "67c9cc7864b4940dbfb246c7b452c1de8e96f140f334d363fcdd87dbfeadab72",
         "signature": "sesqD86ATEG5P4bYw0FjzynDSIlCddrXrXPs1EAtADDLJDSIa9dmTl2SR\u002BFGdKGbGQf2mSwhe0bThkV8hqP6Dw=="
@@ -2230,7 +2229,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-cyrillic-600-normal-8K4wrrwR.woff",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-cyrillic-600-normal-8K4wrrwR.woff",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-cyrillic-600-normal-8K4wrrwR.woff",
         "size": 7020,
         "sha256": "658b2246b9d068b64c9f2dbea7af4faa1a58c9428664ae5507a7306f3999895b",
         "signature": "HVtoYyqfMfiCY5M\u002BTkWe8v9oMO\u002BEBE\u002B4XkV2sgxsZBWCGSIg19jZ32aVtVukpBTjg5x4TbI68U9dohcnRPhVCw=="
@@ -2238,7 +2237,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-cyrillic-600-normal-EVf6-Yzo.woff2",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-cyrillic-600-normal-EVf6-Yzo.woff2",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-cyrillic-600-normal-EVf6-Yzo.woff2",
         "size": 5384,
         "sha256": "b450f960a0d29846370fc050b6183727d2075a2bcb1c5595c99374bf083b5a83",
         "signature": "pmrEGA7WSji/CU5ECUcCNufzdo1ZMH005pLdDO6gMca954CClDta8/VoCmlAzaTVz4NQjfU7Yw04hp3kIHHaDg=="
@@ -2246,7 +2245,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-cyrillic-700-normal-BWTpRfYl.woff2",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-cyrillic-700-normal-BWTpRfYl.woff2",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-cyrillic-700-normal-BWTpRfYl.woff2",
         "size": 5336,
         "sha256": "6251ef44d6390a4f0622432eb852864af90dd1b8310d153c3c6d235e0c412570",
         "signature": "XjwaeTnC5ghJkXvZ3QgGKVaQFWCKBJx\u002BRmH2/icr9/O\u002BRCEuyh\u002BY7tOyWWSkN\u002BfBa7G\u002BhCRvON370fYc\u002BRvuBg=="
@@ -2254,7 +2253,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-cyrillic-700-normal-CEoEElIJ.woff",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-cyrillic-700-normal-CEoEElIJ.woff",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-cyrillic-700-normal-CEoEElIJ.woff",
         "size": 7016,
         "sha256": "3fa4c7db9db401d30363d17e47c191320be64411a0814c9d72ee9dac059cb1eb",
         "signature": "xFeWgon4hG8EeqUFL2Lz5YjV2NkaFhDfxyw\u002BxZenCeKFQH2Z2wQF5Sf\u002BT59EK7OoY919wac9bjRWfYEJzHFBDQ=="
@@ -2262,7 +2261,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-greek-400-normal-B9oWc5Lo.woff",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-greek-400-normal-B9oWc5Lo.woff",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-greek-400-normal-B9oWc5Lo.woff",
         "size": 5664,
         "sha256": "09f89e8369d7745ac5fe92e62a9ea13f66f40fd95b5495fac014c54b3a1ca6cc",
         "signature": "Bc0kE2zacONStPAdbiThwgid3VyneQvk3PTtD0wdTpVLja4r1Tk9FBSyv1Khy2Xx1mY56MLHoxhB5/bEIcy\u002BBw=="
@@ -2270,7 +2269,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-greek-400-normal-C190GLew.woff2",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-greek-400-normal-C190GLew.woff2",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-greek-400-normal-C190GLew.woff2",
         "size": 4228,
         "sha256": "365b7a8eaff022b13ed0561fde3890a04a30507d773ecd5adb3aca8e766a285c",
         "signature": "dvda9B6icMj\u002BIMgTPGCWa2vNhzLwqFwytbnu3qZSNs4LyX4eZqHzf5sryUvIRn6kkMOFEHCk3w0cpK64NdY8DA=="
@@ -2278,7 +2277,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-greek-600-normal-H7WoG9Et.woff2",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-greek-600-normal-H7WoG9Et.woff2",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-greek-600-normal-H7WoG9Et.woff2",
         "size": 4308,
         "sha256": "de02415369898d9aa2d9f30379b6c201fc1c0a7017589d973747d993a68f709b",
         "signature": "6eyZ\u002BJvmy9Evv8c3qU3TCAce5TxefGJ0t5fXmRshRyzcd2I7mtTlKrhY4vUpjQzPLiA36FbVzqIhDy19wJ3CBg=="
@@ -2286,7 +2285,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-greek-600-normal-mc2nkWzM.woff",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-greek-600-normal-mc2nkWzM.woff",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-greek-600-normal-mc2nkWzM.woff",
         "size": 5700,
         "sha256": "5d78d0d7859974f41fc49b1cae442e25575016670c5946c2d1317661c4a728ad",
         "signature": "ifXpn02A\u002BfnFm1wWJdunkvzaAKhrXps6idcEhLo6SBb3DBvynf2B\u002BruqIEq5pYGCIv5/CwlDzLInf2rHm682Dw=="
@@ -2294,7 +2293,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-greek-700-normal-C6CZE3T8.woff2",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-greek-700-normal-C6CZE3T8.woff2",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-greek-700-normal-C6CZE3T8.woff2",
         "size": 4300,
         "sha256": "ccc154baa0425b7761e171d4270aa6e100d0c5c88c1fef65c4d2345a4ab62a80",
         "signature": "YO/59DjiufvhiJzKkj5raNR9HEOhiN\u002BUF5kinQxnlIrBy\u002BDTmL50CWSOdgtZaoDktRiS5rqpJ3Hncy2/L4bsDA=="
@@ -2302,7 +2301,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-greek-700-normal-DEigVDxa.woff",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-greek-700-normal-DEigVDxa.woff",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-greek-700-normal-DEigVDxa.woff",
         "size": 5696,
         "sha256": "ef135812a390dea5041bc99bc3b5cd5d4c0f4f9a01c720a91d85549a56b5904d",
         "signature": "OqLOq1oEuZVgj\u002BqQhsR98zU3xBoK5GlvihljiD4CZGDwJDQArWeUCDnC9ee0aPrSwvFWeMSydykUYOciZ9h4DA=="
@@ -2310,7 +2309,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-latin-400-normal-6-qcROiO.woff",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-latin-400-normal-6-qcROiO.woff",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-latin-400-normal-6-qcROiO.woff",
         "size": 27496,
         "sha256": "658b9ee07b0249cf910a8d6f3d812d46c962bae81d7379a0355b1db35c61586f",
         "signature": "tukD8g6DsqgUDxS/PeDhoinfwvhuFhc69883SH556/YXKVBbpEi6HliBhp4BKMJy5CK/4mQsKWuRsh1XYNmVAQ=="
@@ -2318,7 +2317,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-latin-400-normal-V6pRDFza.woff2",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-latin-400-normal-V6pRDFza.woff2",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-latin-400-normal-V6pRDFza.woff2",
         "size": 21168,
         "sha256": "14425ba9c695763c1547f48a206b7aa60350a33ae23de09f0407877f3fcd89eb",
         "signature": "rqqjBS1T0CuyN5VMxr2wQRvfJCZARAF6xtmqWnTDUNaQ/TDlaQqMnlaABPHccuLp3SvB4xoUyATNXOqWZCAtDQ=="
@@ -2326,7 +2325,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-latin-600-normal-BfsvjouI.woff",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-latin-600-normal-BfsvjouI.woff",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-latin-600-normal-BfsvjouI.woff",
         "size": 28180,
         "sha256": "3f4ad0687bcb0edc596c7c85138c5140ba3a9c5a3ce2ee944f27608c0f18bab9",
         "signature": "1Dz/bOHMph2qLpj0vK6Rn\u002BMWpsPhhAulXiBZ7z5xqgv3uE7EMs5pqv5nTL0MPLT1/Lfcv5F04IgQahIZkD89DQ=="
@@ -2334,7 +2333,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-latin-600-normal-C8RAYTDA.woff2",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-latin-600-normal-C8RAYTDA.woff2",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-latin-600-normal-C8RAYTDA.woff2",
         "size": 21860,
         "sha256": "400c6bfda18d5d14acad1c15d6dcb9f8e13c015e7286317e0b9a482539bef147",
         "signature": "7GzMyTxaFGUlKg2ToEw3MxyeSGZf880Mw5MMuBpNWoTL5KHaMyD95c24GfMfh0q6hVBWe2oHrSPbfsLtMup\u002BBw=="
@@ -2342,7 +2341,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-latin-700-normal-BYuf6tUa.woff2",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-latin-700-normal-BYuf6tUa.woff2",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-latin-700-normal-BYuf6tUa.woff2",
         "size": 21908,
         "sha256": "d0d4e818808f2a0ba39b2b09d1989366f63494e295f003c7ef436697378507e8",
         "signature": "mKsH7CtYljbn/7hHdT\u002BANjy8tNKHSLEC6qbVKkPqNrDP0oUEYciRCXFrQQ1V\u002BAX\u002Bez4i69OqgDZ\u002BHByfgaOiBw=="
@@ -2350,7 +2349,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-latin-700-normal-D3wTyLJW.woff",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-latin-700-normal-D3wTyLJW.woff",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-latin-700-normal-D3wTyLJW.woff",
         "size": 28208,
         "sha256": "5e7319f25a5ef89d2c01c323029ef0bedefad204108e601455ff6f8ae12ca3ff",
         "signature": "ok9d4qX6BsFSa20G9weHnawRyxTpVzTqkU6rpxFwqPLsAEjAKHh73GrYIzwxNlGH6/d5tiehL4kiyXLNY7RkDQ=="
@@ -2358,7 +2357,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-latin-ext-400-normal-Bc8Ftmh3.woff2",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-latin-ext-400-normal-Bc8Ftmh3.woff2",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-latin-ext-400-normal-Bc8Ftmh3.woff2",
         "size": 7336,
         "sha256": "505dfba8ecbe77e82765f36d317ed7ef4ac42719dc5f4ae68d1c483fd22d0d14",
         "signature": "1BcD3bL0fFisTwXBeJMzgI9Db0do/PnUtSSfiYR\u002BRoUNRk31EX4RHFz25CbBoyWBBhN89\u002BaZAoKsWRFfOWflBw=="
@@ -2366,7 +2365,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-latin-ext-400-normal-fXTG6kC5.woff",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-latin-ext-400-normal-fXTG6kC5.woff",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-latin-ext-400-normal-fXTG6kC5.woff",
         "size": 10128,
         "sha256": "e7131bbf591e1ed9b74e44e162f6a39affa00ac21654cb683585d085733f6355",
         "signature": "4R69BFtBuv8XAQMYMVc3ssmNQW9CwLKfFJm5Zr0rWh1zJR5/TcO8x/Gh7/McWTcLG90byt\u002BCD8x8KYopyOHBBw=="
@@ -2374,7 +2373,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-latin-ext-600-normal-BfB_LPfz.woff2",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-latin-ext-600-normal-BfB_LPfz.woff2",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-latin-ext-600-normal-BfB_LPfz.woff2",
         "size": 7512,
         "sha256": "90899aac1c15552c028fd205376bb537a2a5205164fe8626efabad77d7260c20",
         "signature": "49zF\u002Bdb1QuA\u002BbmMG1n3/uXhxNL4AaA39utlVxrK9MuTeZYdqZ8\u002BbpaW4prHYJbKwXFsUdAUr27JY87FX/RTRDw=="
@@ -2382,7 +2381,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-latin-ext-600-normal-DObL3zCW.woff",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-latin-ext-600-normal-DObL3zCW.woff",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-latin-ext-600-normal-DObL3zCW.woff",
         "size": 10316,
         "sha256": "7f5fbd7caf6fefa665e65015225fea76b59d425a7bc4645dfd77e6eb7db35ea2",
         "signature": "0bqPAf6Y0Rui\u002B/AI89aMka25MGNdg\u002BXHV8scd2zWczO4\u002BFOadyn51zrWzJZ3PArUk//aLk3gL4or3m4mmLb1Aw=="
@@ -2390,7 +2389,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-latin-ext-700-normal-CZipNAKV.woff2",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-latin-ext-700-normal-CZipNAKV.woff2",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-latin-ext-700-normal-CZipNAKV.woff2",
         "size": 7472,
         "sha256": "45a606d88f72bc0afae4d1a6988e3dba3a5e77ee51aa3b550e37c31c728f4d2d",
         "signature": "m\u002BZrl\u002Basah/2nqZI3opoaRYSOAbRu\u002BREhe5sPMrFdQWpu1L96tQX5X5RqlYuhj7IMIA2EHNcejqEWqEKDYLYBQ=="
@@ -2398,7 +2397,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-latin-ext-700-normal-CxPITLHs.woff",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-latin-ext-700-normal-CxPITLHs.woff",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-latin-ext-700-normal-CxPITLHs.woff",
         "size": 10304,
         "sha256": "bf9ae9dfc82904a59d601042056be8783288ef3d47a4fb5b0e628db57e6d271c",
         "signature": "2xQTH56\u002BbESvsv6hFrRz69uvgJdkP7mVll0pgKrzqbcusyO\u002B7iQorepzSotndl0569ghq8hgc0l9TB1XfTZNAA=="
@@ -2406,7 +2405,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-vietnamese-400-normal-CqNFfHCs.woff",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-vietnamese-400-normal-CqNFfHCs.woff",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-vietnamese-400-normal-CqNFfHCs.woff",
         "size": 5372,
         "sha256": "1dfe0f740fa86409034058e49474b01126ae9ea8c1ecda905917b90d57f03b00",
         "signature": "x\u002BYk0HXVzMRfBtQjsPvNhUpotv6rvuf\u002B2HPuipSUUngfKAAnY9d6QQyTctPV7cBzEI1Bq/5MJioaL8fZ8dzRBw=="
@@ -2414,7 +2413,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-vietnamese-600-normal-OWROknRo.woff",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-vietnamese-600-normal-OWROknRo.woff",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-vietnamese-600-normal-OWROknRo.woff",
         "size": 5476,
         "sha256": "1e3421e0f17174374ea4b6103d2f0118cf914c36004ca10cd4b092b8390ee6ed",
         "signature": "uAkg/BPq///D2fOUTRxfceYs/fjTcpi90oap9GpXZSaK/5VAAuufUm/PrBxynfhZ2s1/G3pyG8RfsiR1uR1BCQ=="
@@ -2422,7 +2421,7 @@
       {
         "path": "wwwroot/assets/jetbrains-mono-vietnamese-700-normal-BDLVIk2r.woff",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_jetbrains-mono-vietnamese-700-normal-BDLVIk2r.woff",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_jetbrains-mono-vietnamese-700-normal-BDLVIk2r.woff",
         "size": 5452,
         "sha256": "5b505fd67cee30417279006a323f95f306ddf05cf9ccd6e3bba466aa99c40669",
         "signature": "qEHQ17Oi86qIMtmnCY75DxVVjKh9tVtymthDKNtT4YxBOOxt6MmiY\u002BEzZOXZg/e/I/W4uEFPeRbX2Nd\u002BPNdMCQ=="
@@ -2430,7 +2429,7 @@
       {
         "path": "wwwroot/assets/vt323-latin-400-normal-Dqn9ZSPj.woff",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_vt323-latin-400-normal-Dqn9ZSPj.woff",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_vt323-latin-400-normal-Dqn9ZSPj.woff",
         "size": 9752,
         "sha256": "4bf46256dbaa7b6531febc80268b117fb6f71a56ccd9f859de9211b06fd5337c",
         "signature": "QBkh00B6AKEPTbfjtQROUL9xD9d3USHO2Jp3j9odQWjkI2y1lGCRBlXM/He1zUXGTz7/FWe1/NSCla/3P6yFCQ=="
@@ -2438,7 +2437,7 @@
       {
         "path": "wwwroot/assets/vt323-latin-400-normal-wDgJuOC9.woff2",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_vt323-latin-400-normal-wDgJuOC9.woff2",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_vt323-latin-400-normal-wDgJuOC9.woff2",
         "size": 17936,
         "sha256": "8ddbebcc1048154132e1d78eb9b1f7850bca1b7d857035ccf1cb4318ebc615b6",
         "signature": "1zHjpRbLbVrFyM19cQgCdj216F2\u002BNmFTqSQu8pXQcgyXF7LPO4L7eoxOLvVFEvOeRjP6r3gzEv0CtRxRiMb7BQ=="
@@ -2446,7 +2445,7 @@
       {
         "path": "wwwroot/assets/vt323-latin-ext-400-normal-DqOq58ri.woff",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_vt323-latin-ext-400-normal-DqOq58ri.woff",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_vt323-latin-ext-400-normal-DqOq58ri.woff",
         "size": 9632,
         "sha256": "eb8626daea90085942f2d50ef2f5300be73299b9d1bb7cc3aaf95b3724867742",
         "signature": "Bh38NSGelzqxYDyJQVLsg/q/s8/f/r\u002BO\u002B8BWiERKrgGww42A8X\u002BZICMmbOTv4sdQ6rZmh68gm3z08COhFeNuBQ=="
@@ -2454,7 +2453,7 @@
       {
         "path": "wwwroot/assets/vt323-latin-ext-400-normal-iUdYUaX4.woff2",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_vt323-latin-ext-400-normal-iUdYUaX4.woff2",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_vt323-latin-ext-400-normal-iUdYUaX4.woff2",
         "size": 16372,
         "sha256": "4435f062ebe744d097d0d618ac5ad6b8ea25ee3bd6004c5369c24518e70af1f0",
         "signature": "IU8jFqrryKljAb9shI2JKM3MksvmT/rXl6UkeJlkcw1N65KhPhby3M\u002B9To6OJVMdtJTdnk4nfPARUMsjmOKsAg=="
@@ -2462,7 +2461,7 @@
       {
         "path": "wwwroot/assets/vt323-vietnamese-400-normal-D0VnvwZ9.woff2",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_vt323-vietnamese-400-normal-D0VnvwZ9.woff2",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_vt323-vietnamese-400-normal-D0VnvwZ9.woff2",
         "size": 7932,
         "sha256": "84b335a53b55c33f919f11b5cf83d857f053097171461eaba10d44be1c623609",
         "signature": "dra5SYIB\u002BGuBQqau5vwR5ZYv894jzOKeOBuVNCMXwMozUMlmrutFU2DE/84BouerEVxeWslQ7/ztihBcY\u002BUMDA=="
@@ -2470,7 +2469,7 @@
       {
         "path": "wwwroot/assets/vt323-vietnamese-400-normal-D_5Q7Vcv.woff",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_assets_vt323-vietnamese-400-normal-D_5Q7Vcv.woff",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_assets_vt323-vietnamese-400-normal-D_5Q7Vcv.woff",
         "size": 4716,
         "sha256": "17536a351f6e3d7c0e686434d48ff44cc48a2b487a57611be0995987ac338f7c",
         "signature": "cwAgRPzLtqf\u002BEHTIh2LnapdjbX15/EReZkhbDkvSkGAtVqg1l25rzSriChu9LAkZHrY0oKg9S2WCxLQYNnhRBA=="
@@ -2478,15 +2477,15 @@
       {
         "path": "wwwroot/index.html",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_index.html",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_index.html",
         "size": 459,
-        "sha256": "6b2ff5d4a1d24a1826a7a12ce88fe03c6d6ec9ea314d9af707a71bc0226350e7",
-        "signature": "OJ7Va\u002BF4sX7Eqv5k0w5ay8kpOtu5MD2Pwxfk4eN3UZP0iPWhg2Jr3NhuQLiqP7gg6BRKRIAyY7l9KiSeboKqCQ=="
+        "sha256": "1bbc56135f31faba083ad96d6a48e1ed037d7f81292b2435f7b414c8ce31f731",
+        "signature": "dPBJqLa3MlvzhxvQf0l/uV8Lw/2Pksmhh32HsfEDtx6v3MxUgGssCHOHlUHOoU8YUR02J44i6\u002BpbE85Jf1IoAg=="
       },
       {
         "path": "wwwroot/vektor-icon.png",
         "category": "ui",
-        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__wwwroot_vektor-icon.png",
+        "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/win__wwwroot_vektor-icon.png",
         "size": 6391,
         "sha256": "c47bb9184f468c5f0cf530869686cc2a9e270f825ac3739b967453f8f39ad9d6",
         "signature": "mil9\u002BMgeAL3\u002B21Z\u002BTLH0wynPjlz7NjYPPjmv7pf7DDOYp7hS/9Wv\u002BAScmjHCYxZgIim7JWefLgS68OFdVtcRDw=="
@@ -2494,12 +2493,12 @@
     ]
   },
   "android": {
-    "versionCode": 8,
+    "versionCode": 9,
     "apk": {
-      "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/Vektor.apk",
+      "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.7/Vektor.apk",
       "size": 64079453,
-      "sha256": "667e01e974cb8339da6a0a7c9b74b24977d5f239bdb70c12ce2680e884ee0899",
-      "signature": "9JXMvu031qsaq00\u002BK4hXVzu6/ioArQ8diNgjJq00hsUQbgxCMrsWVUULsh/PSdGpm1yYLh12zpKInZ32EVhODw=="
+      "sha256": "c4f1729e1bd9f65c8b8df5d3892da17369b16f0eadf9fd49ddf148e73f833241",
+      "signature": "TBrk3oZIEVecp2hA468bv50m4HCjARhTmcXwpAloutg3ov02K6DUACTeYTpKqQHKjAtGCu9lkLjGtedn1gH1Bg=="
     }
   }
 }
