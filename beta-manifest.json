@@ -3,21 +3,20 @@
   "channel": "beta",
   "version": "1.2.6",
   "buildNumber": 8,
-  "releasedAtUtc": "2026-12-03T13:49:53.1463538Z",
+  "releasedAtUtc": "2026-12-03T14:14:22.4084601Z",
   "minSupportedVersion": "1.0.0",
   "changelog": [
-    "\u0412\u0440\u0435\u043C\u0435\u043D\u043D\u0430\u044F \u0442\u0435\u0441\u0442\u043E\u0432\u0430\u044F \u0441\u0431\u043E\u0440\u043A\u0430 \u0434\u043B\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0438 \u043E\u0442\u043A\u0430\u0442\u0430 OTA",
-    "\u0421\u043F\u0435\u0446\u0438\u0430\u043B\u044C\u043D\u043E\u0435 \u0437\u0430\u0432\u0435\u0440\u0448\u0435\u043D\u0438\u0435 \u0441\u0440\u0430\u0437\u0443 \u043F\u043E\u0441\u043B\u0435 \u043E\u0442\u043A\u0440\u044B\u0442\u0438\u044F \u043E\u043A\u043D\u0430 \u0434\u043E ack",
-    "\u041F\u0443\u0431\u043B\u0438\u043A\u0443\u0435\u0442\u0441\u044F \u0442\u043E\u043B\u044C\u043A\u043E \u0432 \u043A\u0430\u043D\u0430\u043B beta"
+    "\u0418\u0441\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0430 \u043F\u0435\u0440\u0435\u0434\u0430\u0447\u0430 \u0443\u043F\u0440\u0430\u0432\u043B\u0435\u043D\u0438\u044F \u043F\u043E\u043C\u043E\u0449\u043D\u0438\u043A\u0443 \u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u044F",
+    "\u0412\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u0435 \u043F\u043E\u0441\u043B\u0435 \u043F\u0440\u0435\u0440\u0432\u0430\u043D\u043D\u043E\u0433\u043E \u043E\u0431\u043D\u043E\u0432\u043B\u0435\u043D\u0438\u044F"
   ],
-  "manifestSignature": "tR1SVweTdl2tB9ieJEtLqVZEMKdMetRGJHZqNRJHj1Ca104URBlOU5G0uGJcpmECcOpNMs7OC0KtisxRfzLACg==",
+  "manifestSignature": "yD/\u002BpJyj1vhOoLf7ZfARL8nKyjOfacCJtZm2fGWJtFqHd\u002B97XA\u002Bt7L1\u002Buxat01TKsKvlnohSOKCtSkk79A0wAg==",
   "windows": {
-    "totalSize": 210940086,
+    "totalSize": 210941622,
     "fullArchive": {
       "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/Vektor-win-x64.zip",
-      "size": 86004700,
-      "sha256": "f3a6a7c6c32e79a55e0b7eff25bc2dd9f5f911b1dab19338ae71c8e0da04b76c",
-      "signature": "A6iyLKzB79QVlMmkzl6iBGHKumUZUpgXJ2udt36dZfiOB49E1ydplzO5CBSKFn5tUN/boSw7b\u002B84hNnm/VGbAg=="
+      "size": 86005342,
+      "sha256": "fae08fd3a4505226c2ef2b1696a4b0cf3031419393453c44aee77a38d6847151",
+      "signature": "PkSxhKBeSmb4OzjmKT4h88kfYwxZ2KTgnhhRnlhStsN\u002Bz4xGqg0Rou5bDR/cd37nlLnvrha7RcXCMtgEhB8zAQ=="
     },
     "files": [
       {
@@ -1816,9 +1815,9 @@
         "path": "Vektor.Core.dll",
         "category": "app",
         "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Vektor.Core.dll",
-        "size": 322560,
-        "sha256": "24a16ef94ed988823713772109b92d3f8250e76d02af24435c9d5f5318321343",
-        "signature": "ndeifgNOe4pGnv5LJADP5JJrOMoVYl074LRH0fN1xC\u002BOretdPVrHDw2lem\u002Bgnfu61Hm8ucgmVylmdUum\u002B6UjBg=="
+        "size": 324096,
+        "sha256": "801bdc3f98595617e1ddbb6f5e25aeb4977c16469085d27595888e9f2bd7d954",
+        "signature": "i3o8VAFAOjlZbjkahhMeztQT9epb7S1EigFIrvtpOjiEk3wieunWPkx8iwHel6L9FiPmxfITdrl/xabjHEt/Aw=="
       },
       {
         "path": "Vektor.deps.json",
@@ -1833,8 +1832,8 @@
         "category": "app",
         "url": "https://github.com/L1xtal/vektor-updates/releases/download/v1.2.6/win__Vektor.dll",
         "size": 103936,
-        "sha256": "55b125bc07febad4d5cbd2e2f89c5cd7913292bec27c3ba363b47689554b7ebb",
-        "signature": "U9VFI0SVEOgsSYi9qB07D2jqXY5kaotKnZCyX7xONJYDEOlZ1H\u002B6Oo7qU/cQVaaclj0j3v4P0fNrc0h/gpElDA=="
+        "sha256": "25719e06be6c3bb7b5cacae244d1fb97a11796f896e5327a76e2a38c047d0f20",
+        "signature": "2rT72\u002BzmPhN7nsruwSnSLD0gPvDbzKKEpma5svmolFdqq0bL45X4hhxdKCQ2bPm69gtha4agVB\u002BEphMCXZycCg=="
       },
       {
         "path": "Vektor.exe",
